@@ -1,0 +1,3171 @@
+[
+ {
+  "country": "Q228",
+  "legislature": "Q24824",
+  "label": "General Council of Andorra",
+  "seats": "28",
+  "level": "national",
+  "iso3": "AND"
+ },
+ {
+  "country": "Q227",
+  "legislature": "Q330600",
+  "label": "National Assembly of Azerbaijan",
+  "seats": "125",
+  "level": "national",
+  "iso3": "AZE"
+ },
+ {
+  "country": "Q408",
+  "legislature": "Q382118",
+  "label": "Parliament of Australia",
+  "seats": "227",
+  "level": "national",
+  "iso3": "AUS"
+ },
+ {
+  "country": "Q965",
+  "legislature": "Q619238",
+  "label": "National Assembly of Burkina Faso",
+  "seats": "127",
+  "level": "national",
+  "iso3": "BFA"
+ },
+ {
+  "country": "Q219",
+  "legislature": "Q639704",
+  "label": "National Assembly of Bulgaria",
+  "seats": "240",
+  "level": "national",
+  "iso3": "BGR"
+ },
+ {
+  "country": "Q414",
+  "legislature": "Q646190",
+  "label": "Argentine National Congress",
+  "seats": null,
+  "level": "national",
+  "iso3": "ARG"
+ },
+ {
+  "country": "Q222",
+  "legislature": "Q1135960",
+  "label": "Parliament of Albania",
+  "seats": "140",
+  "level": "national",
+  "iso3": "ALB"
+ },
+ {
+  "country": "Q31",
+  "legislature": "Q1137059",
+  "label": "Belgian Federal Parliament",
+  "seats": null,
+  "level": "national",
+  "iso3": "BEL"
+ },
+ {
+  "country": "Q781",
+  "legislature": "Q1280751",
+  "label": "Parliament of Antigua and Barbuda",
+  "seats": null,
+  "level": "national",
+  "iso3": "ATG"
+ },
+ {
+  "country": "Q399",
+  "legislature": "Q1337463",
+  "label": "National Assembly of Armenia",
+  "seats": "107",
+  "level": "national",
+  "iso3": "ARM"
+ },
+ {
+  "country": "Q778",
+  "legislature": "Q1572486",
+  "label": "Parliament of The Bahamas",
+  "seats": "54",
+  "level": "national",
+  "iso3": "BHS"
+ },
+ {
+  "country": "Q902",
+  "legislature": "Q1684080",
+  "label": "Jatiya Sangsad",
+  "seats": "350",
+  "level": "national",
+  "iso3": "BGD"
+ },
+ {
+  "country": "Q916",
+  "legislature": "Q1969479",
+  "label": "National Assembly of Angola",
+  "seats": "220",
+  "level": "national",
+  "iso3": "AGO"
+ },
+ {
+  "country": "Q962",
+  "legislature": "Q1969527",
+  "label": "National Assembly",
+  "seats": "109",
+  "level": "national",
+  "iso3": "BEN"
+ },
+ {
+  "country": "Q225",
+  "legislature": "Q2604031",
+  "label": "Parliamentary Assembly of Bosnia and Herzegovina",
+  "seats": null,
+  "level": "national",
+  "iso3": "BIH"
+ },
+ {
+  "country": "Q398",
+  "legislature": "Q3242616",
+  "label": "National Assembly of Bahrain",
+  "seats": null,
+  "level": "national",
+  "iso3": "BHR"
+ },
+ {
+  "country": "Q40",
+  "legislature": "Q4817650",
+  "label": "Austrian Parliament",
+  "seats": null,
+  "level": "national",
+  "iso3": "AUT"
+ },
+ {
+  "country": "Q878",
+  "legislature": "Q5440456",
+  "label": "Federal Supreme Council",
+  "seats": null,
+  "level": "national",
+  "iso3": "ARE"
+ },
+ {
+  "country": "Q967",
+  "legislature": "Q7138930",
+  "label": "Parliament of Burundi",
+  "seats": null,
+  "level": "national",
+  "iso3": "BDI"
+ },
+ {
+  "country": "Q148",
+  "legislature": "Q19211",
+  "label": "National People's Congress",
+  "seats": "2987",
+  "level": "national",
+  "iso3": "CHN"
+ },
+ {
+  "country": "Q974",
+  "legislature": "Q282928",
+  "label": "Parliament of the Democratic Republic of the Congo",
+  "seats": null,
+  "level": "national",
+  "iso3": "COD"
+ },
+ {
+  "country": "Q16",
+  "legislature": "Q475689",
+  "label": "Parliament of Canada",
+  "seats": "443",
+  "level": "national",
+  "iso3": "CAN"
+ },
+ {
+  "country": "Q39",
+  "legislature": "Q684719",
+  "label": "Federal Assembly of Switzerland",
+  "seats": "246",
+  "level": "national",
+  "iso3": "CHE"
+ },
+ {
+  "country": "Q963",
+  "legislature": "Q859658",
+  "label": "National Assembly of Botswana",
+  "seats": "63",
+  "level": "national",
+  "iso3": "BWA"
+ },
+ {
+  "country": "Q155",
+  "legislature": "Q949699",
+  "label": "National Congress of Brazil",
+  "seats": null,
+  "level": "national",
+  "iso3": "BRA"
+ },
+ {
+  "country": "Q739",
+  "legislature": "Q1284236",
+  "label": "Congress of Colombia",
+  "seats": null,
+  "level": "national",
+  "iso3": "COL"
+ },
+ {
+  "country": "Q970",
+  "legislature": "Q1573424",
+  "label": "Assembly of the Union of the Comoros",
+  "seats": "33",
+  "level": "national",
+  "iso3": "COM"
+ },
+ {
+  "country": "Q929",
+  "legislature": "Q1577158",
+  "label": "National Assembly",
+  "seats": "100",
+  "level": "national",
+  "iso3": "CAF"
+ },
+ {
+  "country": "Q1011",
+  "legislature": "Q1718790",
+  "label": "National Assembly of Cape Verde",
+  "seats": "72",
+  "level": "national",
+  "iso3": "CPV"
+ },
+ {
+  "country": "Q184",
+  "legislature": "Q1798607",
+  "label": "National Assembly of the Republic of Belarus",
+  "seats": "174",
+  "level": "national",
+  "iso3": "BLR"
+ },
+ {
+  "country": "Q242",
+  "legislature": "Q1965042",
+  "label": "National Assembly",
+  "seats": null,
+  "level": "national",
+  "iso3": "BLZ"
+ },
+ {
+  "country": "Q750",
+  "legislature": "Q1968458",
+  "label": "Plurinational Legislative Assembly",
+  "seats": "166",
+  "level": "national",
+  "iso3": "BOL"
+ },
+ {
+  "country": "Q298",
+  "legislature": "Q1968468",
+  "label": "National Congress of Chile",
+  "seats": null,
+  "level": "national",
+  "iso3": "CHL"
+ },
+ {
+  "country": "Q917",
+  "legislature": "Q2080399",
+  "label": "Parliament of Bhutan",
+  "seats": null,
+  "level": "national",
+  "iso3": "BTN"
+ },
+ {
+  "country": "Q921",
+  "legislature": "Q2396996",
+  "label": "Legislative Council of Brunei",
+  "seats": "37",
+  "level": "national",
+  "iso3": "BRN"
+ },
+ {
+  "country": "Q244",
+  "legislature": "Q2565909",
+  "label": "Parliament of Barbados",
+  "seats": null,
+  "level": "national",
+  "iso3": "BRB"
+ },
+ {
+  "country": "Q971",
+  "legislature": "Q4345421",
+  "label": "Parliament of the Republic of the Congo",
+  "seats": null,
+  "level": "national",
+  "iso3": "COG"
+ },
+ {
+  "country": "Q1009",
+  "legislature": "Q25039919",
+  "label": "Parliament of Cameroon",
+  "seats": null,
+  "level": "national",
+  "iso3": "CMR"
+ },
+ {
+  "country": "Q1008",
+  "legislature": "Q27881072",
+  "label": "Parliament of Ivory Coast",
+  "seats": null,
+  "level": "national",
+  "iso3": "CIV"
+ },
+ {
+  "country": "Q183",
+  "legislature": "Q146138",
+  "label": "Bundesrat",
+  "seats": "69",
+  "level": "national",
+  "iso3": "DEU"
+ },
+ {
+  "country": "Q183",
+  "legislature": "Q154797",
+  "label": "German Bundestag",
+  "seats": "630",
+  "level": "national",
+  "iso3": "DEU"
+ },
+ {
+  "country": "Q191",
+  "legislature": "Q217799",
+  "label": "Riigikogu",
+  "seats": "101",
+  "level": "national",
+  "iso3": "EST"
+ },
+ {
+  "country": "Q29",
+  "legislature": "Q219692",
+  "label": "Cortes Generales",
+  "seats": null,
+  "level": "national",
+  "iso3": "ESP"
+ },
+ {
+  "country": "Q115",
+  "legislature": "Q257899",
+  "label": "Federal Parliamentary Assembly",
+  "seats": null,
+  "level": "national",
+  "iso3": "ETH"
+ },
+ {
+  "country": "Q786",
+  "legislature": "Q595411",
+  "label": "Congress of the Dominican Republic",
+  "seats": null,
+  "level": "national",
+  "iso3": "DOM"
+ },
+ {
+  "country": "Q142",
+  "legislature": "Q632552",
+  "label": "French Parliament",
+  "seats": null,
+  "level": "national",
+  "iso3": "FRA"
+ },
+ {
+  "country": "Q33",
+  "legislature": "Q643412",
+  "label": "Parliament of Finland",
+  "seats": "200",
+  "level": "national",
+  "iso3": "FIN"
+ },
+ {
+  "country": "Q241",
+  "legislature": "Q720753",
+  "label": "National Assembly of People's Power",
+  "seats": "470",
+  "level": "national",
+  "iso3": "CUB"
+ },
+ {
+  "country": "Q229",
+  "legislature": "Q1112381",
+  "label": "House of Representatives",
+  "seats": "56",
+  "level": "national",
+  "iso3": "CYP"
+ },
+ {
+  "country": "Q977",
+  "legislature": "Q1139363",
+  "label": "National Assembly",
+  "seats": "65",
+  "level": "national",
+  "iso3": "DJI"
+ },
+ {
+  "country": "Q702",
+  "legislature": "Q1287548",
+  "label": "Congress of the Federated States of Micronesia",
+  "seats": "14",
+  "level": "national",
+  "iso3": "FSM"
+ },
+ {
+  "country": "Q784",
+  "legislature": "Q1297237",
+  "label": "House of Assembly of Dominica",
+  "seats": "21",
+  "level": "national",
+  "iso3": "DMA"
+ },
+ {
+  "country": "Q736",
+  "legislature": "Q1319595",
+  "label": "National Assembly",
+  "seats": "137",
+  "level": "national",
+  "iso3": "ECU"
+ },
+ {
+  "country": "Q800",
+  "legislature": "Q1386962",
+  "label": "Legislative Assembly of Costa Rica",
+  "seats": "57",
+  "level": "national",
+  "iso3": "CRI"
+ },
+ {
+  "country": "Q986",
+  "legislature": "Q2094027",
+  "label": "National Assembly",
+  "seats": "104",
+  "level": "national",
+  "iso3": "ERI"
+ },
+ {
+  "country": "Q213",
+  "legislature": "Q2347172",
+  "label": "Parliament of the Czech Republic",
+  "seats": null,
+  "level": "national",
+  "iso3": "CZE"
+ },
+ {
+  "country": "Q79",
+  "legislature": "Q2584535",
+  "label": "Parliament of Egypt",
+  "seats": "596",
+  "level": "national",
+  "iso3": "EGY"
+ },
+ {
+  "country": "Q262",
+  "legislature": "Q3142337",
+  "label": "Parliament of Algeria",
+  "seats": null,
+  "level": "national",
+  "iso3": "DZA"
+ },
+ {
+  "country": "Q1000",
+  "legislature": "Q4345413",
+  "label": "Parliament of Gabon",
+  "seats": null,
+  "level": "national",
+  "iso3": "GAB"
+ },
+ {
+  "country": "Q712",
+  "legislature": "Q4345425",
+  "label": "Parliament of Fiji",
+  "seats": "51",
+  "level": "national",
+  "iso3": "FJI"
+ },
+ {
+  "country": "Q145",
+  "legislature": "Q11010",
+  "label": "Parliament of the United Kingdom",
+  "seats": "1433",
+  "level": "national",
+  "iso3": "GBR"
+ },
+ {
+  "country": "Q27",
+  "legislature": "Q129821",
+  "label": "Oireachtas",
+  "seats": null,
+  "level": "national",
+  "iso3": "IRL"
+ },
+ {
+  "country": "Q224",
+  "legislature": "Q371576",
+  "label": "Parliament of Croatia",
+  "seats": "151",
+  "level": "national",
+  "iso3": "HRV"
+ },
+ {
+  "country": "Q794",
+  "legislature": "Q378605",
+  "label": "Islamic Consultative Assembly",
+  "seats": "290",
+  "level": "national",
+  "iso3": "IRN"
+ },
+ {
+  "country": "Q41",
+  "legislature": "Q477089",
+  "label": "Hellenic Parliament",
+  "seats": "300",
+  "level": "national",
+  "iso3": "GRC"
+ },
+ {
+  "country": "Q28",
+  "legislature": "Q648716",
+  "label": "National Assembly",
+  "seats": "199",
+  "level": "national",
+  "iso3": "HUN"
+ },
+ {
+  "country": "Q668",
+  "legislature": "Q695252",
+  "label": "Parliament of India",
+  "seats": null,
+  "level": "national",
+  "iso3": "IND"
+ },
+ {
+  "country": "Q1007",
+  "legislature": "Q740533",
+  "label": "National People's Assembly",
+  "seats": "100",
+  "level": "national",
+  "iso3": "GNB"
+ },
+ {
+  "country": "Q790",
+  "legislature": "Q742110",
+  "label": "Parliament of Haiti",
+  "seats": null,
+  "level": "national",
+  "iso3": "HTI"
+ },
+ {
+  "country": "Q252",
+  "legislature": "Q818711",
+  "label": "People's Consultative Assembly",
+  "seats": "732",
+  "level": "national",
+  "iso3": "IDN"
+ },
+ {
+  "country": "Q774",
+  "legislature": "Q1136026",
+  "label": "Congress of the Republic of Guatemala",
+  "seats": "160",
+  "level": "national",
+  "iso3": "GTM"
+ },
+ {
+  "country": "Q769",
+  "legislature": "Q1253647",
+  "label": "Parliament of Grenada",
+  "seats": "29",
+  "level": "national",
+  "iso3": "GRD"
+ },
+ {
+  "country": "Q783",
+  "legislature": "Q1415847",
+  "label": "National Congress of Honduras",
+  "seats": "128",
+  "level": "national",
+  "iso3": "HND"
+ },
+ {
+  "country": "Q230",
+  "legislature": "Q1417210",
+  "label": "Parliament of Georgia",
+  "seats": "150",
+  "level": "national",
+  "iso3": "GEO"
+ },
+ {
+  "country": "Q1005",
+  "legislature": "Q1427127",
+  "label": "National Assembly of The Gambia",
+  "seats": "58",
+  "level": "national",
+  "iso3": "GMB"
+ },
+ {
+  "country": "Q734",
+  "legislature": "Q1512579",
+  "label": "National Assembly",
+  "seats": "65",
+  "level": "national",
+  "iso3": "GUY"
+ },
+ {
+  "country": "Q117",
+  "legislature": "Q1807513",
+  "label": "Parliament of Ghana",
+  "seats": "275",
+  "level": "national",
+  "iso3": "GHA"
+ },
+ {
+  "country": "Q1006",
+  "legislature": "Q1853235",
+  "label": "National Assembly",
+  "seats": "114",
+  "level": "national",
+  "iso3": "GIN"
+ },
+ {
+  "country": "Q796",
+  "legislature": "Q1973075",
+  "label": "Council of Representatives of Iraq",
+  "seats": "329",
+  "level": "national",
+  "iso3": "IRQ"
+ },
+ {
+  "country": "Q983",
+  "legislature": "Q16878152",
+  "label": "Parliament of Equatorial Guinea",
+  "seats": "170",
+  "level": "national",
+  "iso3": "GNQ"
+ },
+ {
+  "country": "Q766",
+  "legislature": "Q122635",
+  "label": "Parliament of Jamaica",
+  "seats": "84",
+  "level": "national",
+  "iso3": "JAM"
+ },
+ {
+  "country": "Q189",
+  "legislature": "Q131279",
+  "label": "Althing",
+  "seats": "63",
+  "level": "national",
+  "iso3": "ISL"
+ },
+ {
+  "country": "Q801",
+  "legislature": "Q133396",
+  "label": "Knesset",
+  "seats": "120",
+  "level": "national",
+  "iso3": "ISR"
+ },
+ {
+  "country": "Q17",
+  "legislature": "Q202384",
+  "label": "National Diet",
+  "seats": null,
+  "level": "national",
+  "iso3": "JPN"
+ },
+ {
+  "country": "Q884",
+  "legislature": "Q494162",
+  "label": "National Assembly of South Korea",
+  "seats": "300",
+  "level": "national",
+  "iso3": "KOR"
+ },
+ {
+  "country": "Q813",
+  "legislature": "Q578193",
+  "label": "Supreme Council",
+  "seats": "90",
+  "level": "national",
+  "iso3": "KGZ"
+ },
+ {
+  "country": "Q813",
+  "legislature": "Q578193",
+  "label": "Supreme Council",
+  "seats": "120",
+  "level": "national",
+  "iso3": "KGZ"
+ },
+ {
+  "country": "Q763",
+  "legislature": "Q654504",
+  "label": "National Assembly",
+  "seats": "15",
+  "level": "national",
+  "iso3": "KNA"
+ },
+ {
+  "country": "Q810",
+  "legislature": "Q820697",
+  "label": "Parliament of Jordan",
+  "seats": null,
+  "level": "national",
+  "iso3": "JOR"
+ },
+ {
+  "country": "Q38",
+  "legislature": "Q1117578",
+  "label": "Italian Parliament",
+  "seats": null,
+  "level": "national",
+  "iso3": "ITA"
+ },
+ {
+  "country": "Q817",
+  "legislature": "Q1139228",
+  "label": "National Assembly of Kuwait",
+  "seats": "50",
+  "level": "national",
+  "iso3": "KWT"
+ },
+ {
+  "country": "Q347",
+  "legislature": "Q1149644",
+  "label": "Landtag of Liechtenstein",
+  "seats": "25",
+  "level": "national",
+  "iso3": "LIE"
+ },
+ {
+  "country": "Q819",
+  "legislature": "Q1188525",
+  "label": "National Assembly",
+  "seats": "164",
+  "level": "national",
+  "iso3": "LAO"
+ },
+ {
+  "country": "Q710",
+  "legislature": "Q1281107",
+  "label": "House of Assembly of Kiribati",
+  "seats": "45",
+  "level": "national",
+  "iso3": "KIR"
+ },
+ {
+  "country": "Q424",
+  "legislature": "Q1320418",
+  "label": "Parliament of Cambodia",
+  "seats": null,
+  "level": "national",
+  "iso3": "KHM"
+ },
+ {
+  "country": "Q822",
+  "legislature": "Q1422275",
+  "label": "Parliament of Lebanon",
+  "seats": "128",
+  "level": "national",
+  "iso3": "LBN"
+ },
+ {
+  "country": "Q760",
+  "legislature": "Q1563736",
+  "label": "Parliament of Saint Lucia",
+  "seats": null,
+  "level": "national",
+  "iso3": "LCA"
+ },
+ {
+  "country": "Q232",
+  "legislature": "Q2995409",
+  "label": "Parliament of Kazakhstan",
+  "seats": null,
+  "level": "national",
+  "iso3": "KAZ"
+ },
+ {
+  "country": "Q1014",
+  "legislature": "Q4345418",
+  "label": "Legislature of Liberia",
+  "seats": null,
+  "level": "national",
+  "iso3": "LBR"
+ },
+ {
+  "country": "Q114",
+  "legislature": "Q14468380",
+  "label": "Parliament of Kenya",
+  "seats": null,
+  "level": "national",
+  "iso3": "KEN"
+ },
+ {
+  "country": "Q1016",
+  "legislature": "Q17443556",
+  "label": "House of Representatives",
+  "seats": "200",
+  "level": "national",
+  "iso3": "LBY"
+ },
+ {
+  "country": "Q1016",
+  "legislature": "Q22120968",
+  "label": "High Council of State",
+  "seats": "145",
+  "level": "national",
+  "iso3": "LBY"
+ },
+ {
+  "country": "Q37",
+  "legislature": "Q374152",
+  "label": "Seimas",
+  "seats": "141",
+  "level": "national",
+  "iso3": "LTU"
+ },
+ {
+  "country": "Q32",
+  "legislature": "Q517449",
+  "label": "Chamber of Deputies",
+  "seats": "60",
+  "level": "national",
+  "iso3": "LUX"
+ },
+ {
+  "country": "Q217",
+  "legislature": "Q555809",
+  "label": "Parliament of the Republic of Moldova",
+  "seats": "101",
+  "level": "national",
+  "iso3": "MDA"
+ },
+ {
+  "country": "Q826",
+  "legislature": "Q650066",
+  "label": "People's Majlis",
+  "seats": "85",
+  "level": "national",
+  "iso3": "MDV"
+ },
+ {
+  "country": "Q211",
+  "legislature": "Q822919",
+  "label": "Saeima",
+  "seats": "100",
+  "level": "national",
+  "iso3": "LVA"
+ },
+ {
+  "country": "Q235",
+  "legislature": "Q1127198",
+  "label": "National Council",
+  "seats": "24",
+  "level": "national",
+  "iso3": "MCO"
+ },
+ {
+  "country": "Q912",
+  "legislature": "Q1138071",
+  "label": "National Assembly",
+  "seats": "147",
+  "level": "national",
+  "iso3": "MLI"
+ },
+ {
+  "country": "Q1025",
+  "legislature": "Q1138935",
+  "label": "National Assembly",
+  "seats": "176",
+  "level": "national",
+  "iso3": "MRT"
+ },
+ {
+  "country": "Q221",
+  "legislature": "Q1258164",
+  "label": "Assembly of North Macedonia",
+  "seats": "123",
+  "level": "national",
+  "iso3": "MKD"
+ },
+ {
+  "country": "Q709",
+  "legislature": "Q1280186",
+  "label": "Legislature of the Marshall Islands",
+  "seats": "33",
+  "level": "national",
+  "iso3": "MHL"
+ },
+ {
+  "country": "Q854",
+  "legislature": "Q1450753",
+  "label": "Parliament of Sri Lanka",
+  "seats": "225",
+  "level": "national",
+  "iso3": "LKA"
+ },
+ {
+  "country": "Q96",
+  "legislature": "Q1484825",
+  "label": "Congress of the Union",
+  "seats": null,
+  "level": "national",
+  "iso3": "MEX"
+ },
+ {
+  "country": "Q711",
+  "legislature": "Q1544714",
+  "label": "State Great Khural",
+  "seats": "76",
+  "level": "national",
+  "iso3": "MNG"
+ },
+ {
+  "country": "Q236",
+  "legislature": "Q1579497",
+  "label": "Parliament of Montenegro",
+  "seats": "81",
+  "level": "national",
+  "iso3": "MNE"
+ },
+ {
+  "country": "Q233",
+  "legislature": "Q1817866",
+  "label": "Parliament of Malta",
+  "seats": "67",
+  "level": "national",
+  "iso3": "MLT"
+ },
+ {
+  "country": "Q1029",
+  "legislature": "Q1848595",
+  "label": "Assembly of the Republic",
+  "seats": "250",
+  "level": "national",
+  "iso3": "MOZ"
+ },
+ {
+  "country": "Q1028",
+  "legislature": "Q3004884",
+  "label": "Parliament of Morocco",
+  "seats": null,
+  "level": "national",
+  "iso3": "MAR"
+ },
+ {
+  "country": "Q836",
+  "legislature": "Q3363019",
+  "label": "Assembly of the Union",
+  "seats": null,
+  "level": "national",
+  "iso3": "MMR"
+ },
+ {
+  "country": "Q1019",
+  "legislature": "Q3919000",
+  "label": "Parliament of Madagascar",
+  "seats": null,
+  "level": "national",
+  "iso3": "MDG"
+ },
+ {
+  "country": "Q1013",
+  "legislature": "Q4345419",
+  "label": "Parliament of Lesotho",
+  "seats": null,
+  "level": "national",
+  "iso3": "LSO"
+ },
+ {
+  "country": "Q691",
+  "legislature": "Q24563",
+  "label": "National Parliament of Papua New Guinea",
+  "seats": "111",
+  "level": "national",
+  "iso3": "PNG"
+ },
+ {
+  "country": "Q20",
+  "legislature": "Q109016",
+  "label": "Stortinget",
+  "seats": "169",
+  "level": "national",
+  "iso3": "NOR"
+ },
+ {
+  "country": "Q419",
+  "legislature": "Q1357543",
+  "label": "Congress of the Republic of Peru",
+  "seats": "130",
+  "level": "national",
+  "iso3": "PER"
+ },
+ {
+  "country": "Q804",
+  "legislature": "Q1368588",
+  "label": "National Assembly of Panama",
+  "seats": "71",
+  "level": "national",
+  "iso3": "PAN"
+ },
+ {
+  "country": "Q695",
+  "legislature": "Q1384462",
+  "label": "Palau National Congress",
+  "seats": null,
+  "level": "national",
+  "iso3": "PLW"
+ },
+ {
+  "country": "Q664",
+  "legislature": "Q1520966",
+  "label": "New Zealand Parliament",
+  "seats": "120",
+  "level": "national",
+  "iso3": "NZL"
+ },
+ {
+  "country": "Q928",
+  "legislature": "Q1542985",
+  "label": "Congress of the Philippines",
+  "seats": null,
+  "level": "national",
+  "iso3": "PHL"
+ },
+ {
+  "country": "Q1020",
+  "legislature": "Q1577811",
+  "label": "National Assembly",
+  "seats": "193",
+  "level": "national",
+  "iso3": "MWI"
+ },
+ {
+  "country": "Q1027",
+  "legislature": "Q1854129",
+  "label": "National Assembly of Mauritius",
+  "seats": "70",
+  "level": "national",
+  "iso3": "MUS"
+ },
+ {
+  "country": "Q1032",
+  "legislature": "Q1969585",
+  "label": "National Assembly",
+  "seats": "171",
+  "level": "national",
+  "iso3": "NER"
+ },
+ {
+  "country": "Q811",
+  "legislature": "Q1969591",
+  "label": "Asamblea Nacional de Nicaragua",
+  "seats": "92",
+  "level": "national",
+  "iso3": "NIC"
+ },
+ {
+  "country": "Q697",
+  "legislature": "Q1972029",
+  "label": "Parliament of Nauru",
+  "seats": "19",
+  "level": "national",
+  "iso3": "NRU"
+ },
+ {
+  "country": "Q36",
+  "legislature": "Q2102558",
+  "label": "Parliament of Poland",
+  "seats": "560",
+  "level": "national",
+  "iso3": "POL"
+ },
+ {
+  "country": "Q1033",
+  "legislature": "Q2635070",
+  "label": "National Assembly of Nigeria",
+  "seats": null,
+  "level": "national",
+  "iso3": "NGA"
+ },
+ {
+  "country": "Q843",
+  "legislature": "Q2665089",
+  "label": "Parliament of Pakistan",
+  "seats": null,
+  "level": "national",
+  "iso3": "PAK"
+ },
+ {
+  "country": "Q833",
+  "legislature": "Q2986392",
+  "label": "Parliament of Malaysia",
+  "seats": null,
+  "level": "national",
+  "iso3": "MYS"
+ },
+ {
+  "country": "Q837",
+  "legislature": "Q3896143",
+  "label": "Parliament of Nepal",
+  "seats": null,
+  "level": "national",
+  "iso3": "NPL"
+ },
+ {
+  "country": "Q1030",
+  "legislature": "Q4167580",
+  "label": "Parliament of Namibia",
+  "seats": null,
+  "level": "national",
+  "iso3": "NAM"
+ },
+ {
+  "country": "Q842",
+  "legislature": "Q5176472",
+  "label": "Council of Oman",
+  "seats": null,
+  "level": "national",
+  "iso3": "OMN"
+ },
+ {
+  "country": "Q1045",
+  "legislature": "Q176597",
+  "label": "Federal Parliament of Somalia",
+  "seats": null,
+  "level": "national",
+  "iso3": "SOM"
+ },
+ {
+  "country": "Q219060",
+  "legislature": "Q339033",
+  "label": "Palestinian Legislative Council",
+  "seats": "132",
+  "level": "national",
+  "iso3": "PSE"
+ },
+ {
+  "country": "Q159",
+  "legislature": "Q457869",
+  "label": "Federal Assembly of the Russian Federation",
+  "seats": null,
+  "level": "national",
+  "iso3": "RUS"
+ },
+ {
+  "country": "Q423",
+  "legislature": "Q714698",
+  "label": "Supreme People's Assembly",
+  "seats": "687",
+  "level": "national",
+  "iso3": "PRK"
+ },
+ {
+  "country": "Q685",
+  "legislature": "Q727851",
+  "label": "National Parliament of Solomon Islands",
+  "seats": "50",
+  "level": "national",
+  "iso3": "SLB"
+ },
+ {
+  "country": "Q45",
+  "legislature": "Q740564",
+  "label": "Assembly of the Republic",
+  "seats": "230",
+  "level": "national",
+  "iso3": "PRT"
+ },
+ {
+  "country": "Q238",
+  "legislature": "Q817979",
+  "label": "Grand and General Council",
+  "seats": "60",
+  "level": "national",
+  "iso3": "SMR"
+ },
+ {
+  "country": "Q846",
+  "legislature": "Q818691",
+  "label": "Consultative Assembly of Qatar",
+  "seats": "45",
+  "level": "national",
+  "iso3": "QAT"
+ },
+ {
+  "country": "Q851",
+  "legislature": "Q818708",
+  "label": "Consultative Assembly of Saudi Arabia",
+  "seats": "150",
+  "level": "national",
+  "iso3": "SAU"
+ },
+ {
+  "country": "Q403",
+  "legislature": "Q920222",
+  "label": "National Assembly of Serbia",
+  "seats": "250",
+  "level": "national",
+  "iso3": "SRB"
+ },
+ {
+  "country": "Q1044",
+  "legislature": "Q1138130",
+  "label": "Parliament of Sierra Leone",
+  "seats": "124",
+  "level": "national",
+  "iso3": "SLE"
+ },
+ {
+  "country": "Q1039",
+  "legislature": "Q1267064",
+  "label": "Asamblea Nacional de Santo Tomé y Príncipe",
+  "seats": "55",
+  "level": "national",
+  "iso3": "STP"
+ },
+ {
+  "country": "Q334",
+  "legislature": "Q1517231",
+  "label": "Parliament of Singapore",
+  "seats": "99",
+  "level": "national",
+  "iso3": "SGP"
+ },
+ {
+  "country": "Q792",
+  "legislature": "Q1812873",
+  "label": "Legislative Assembly of El Salvador",
+  "seats": "60",
+  "level": "national",
+  "iso3": "SLV"
+ },
+ {
+  "country": "Q218",
+  "legislature": "Q1813360",
+  "label": "Parliament of Romania",
+  "seats": "466",
+  "level": "national",
+  "iso3": "ROU"
+ },
+ {
+  "country": "Q1041",
+  "legislature": "Q1853640",
+  "label": "National Assembly",
+  "seats": "165",
+  "level": "national",
+  "iso3": "SEN"
+ },
+ {
+  "country": "Q733",
+  "legislature": "Q2511660",
+  "label": "Congress of Paraguay",
+  "seats": null,
+  "level": "national",
+  "iso3": "PRY"
+ },
+ {
+  "country": "Q1037",
+  "legislature": "Q4162795",
+  "label": "Parliament of Rwanda",
+  "seats": null,
+  "level": "national",
+  "iso3": "RWA"
+ },
+ {
+  "country": "Q1049",
+  "legislature": "Q4902948",
+  "label": "National Legislature",
+  "seats": null,
+  "level": "national",
+  "iso3": "SDN"
+ },
+ {
+  "country": "Q958",
+  "legislature": "Q5018721",
+  "label": "National Legislature of South Sudan",
+  "seats": null,
+  "level": "national",
+  "iso3": "SSD"
+ },
+ {
+  "country": "Q34",
+  "legislature": "Q272930",
+  "label": "Parliament of Sweden",
+  "seats": "349",
+  "level": "national",
+  "iso3": "SWE"
+ },
+ {
+  "country": "Q43",
+  "legislature": "Q274918",
+  "label": "Grand National Assembly of Turkey",
+  "seats": "600",
+  "level": "national",
+  "iso3": "TUR"
+ },
+ {
+  "country": "Q1042",
+  "legislature": "Q676484",
+  "label": "National Assembly of Seychelles",
+  "seats": "31",
+  "level": "national",
+  "iso3": "SYC"
+ },
+ {
+  "country": "Q574",
+  "legislature": "Q680806",
+  "label": "National Parliament",
+  "seats": "65",
+  "level": "national",
+  "iso3": "TLS"
+ },
+ {
+  "country": "Q865",
+  "legislature": "Q715869",
+  "label": "Legislative Yuan",
+  "seats": "113",
+  "level": "national",
+  "iso3": "TWN"
+ },
+ {
+  "country": "Q672",
+  "legislature": "Q897278",
+  "label": "Parliament of Tuvalu",
+  "seats": "16",
+  "level": "national",
+  "iso3": "TUV"
+ },
+ {
+  "country": "Q924",
+  "legislature": "Q1138299",
+  "label": "National Assembly",
+  "seats": "393",
+  "level": "national",
+  "iso3": "TZA"
+ },
+ {
+  "country": "Q214",
+  "legislature": "Q1139204",
+  "label": "National Council of the Slovak Republic",
+  "seats": "150",
+  "level": "national",
+  "iso3": "SVK"
+ },
+ {
+  "country": "Q678",
+  "legislature": "Q1287831",
+  "label": "Legislative Assembly of Tonga",
+  "seats": "26",
+  "level": "national",
+  "iso3": "TON"
+ },
+ {
+  "country": "Q215",
+  "legislature": "Q1288169",
+  "label": "Slovenian Parliament",
+  "seats": null,
+  "level": "national",
+  "iso3": "SVN"
+ },
+ {
+  "country": "Q869",
+  "legislature": "Q1368318",
+  "label": "National Assembly of Thailand",
+  "seats": "500",
+  "level": "national",
+  "iso3": "THA"
+ },
+ {
+  "country": "Q858",
+  "legislature": "Q1372196",
+  "label": "People's Assembly of Syria",
+  "seats": "210",
+  "level": "national",
+  "iso3": "SYR"
+ },
+ {
+  "country": "Q657",
+  "legislature": "Q1599346",
+  "label": "National Assembly",
+  "seats": "155",
+  "level": "national",
+  "iso3": "TCD"
+ },
+ {
+  "country": "Q730",
+  "legislature": "Q1760847",
+  "label": "National Assembly",
+  "seats": "51",
+  "level": "national",
+  "iso3": "SUR"
+ },
+ {
+  "country": "Q945",
+  "legislature": "Q1969578",
+  "label": "National Assembly",
+  "seats": "81",
+  "level": "national",
+  "iso3": "TGO"
+ },
+ {
+  "country": "Q863",
+  "legislature": "Q2011165",
+  "label": "Supreme Assembly",
+  "seats": "97",
+  "level": "national",
+  "iso3": "TJK"
+ },
+ {
+  "country": "Q1050",
+  "legislature": "Q7138942",
+  "label": "Parliament of Eswatini",
+  "seats": null,
+  "level": "national",
+  "iso3": "SWZ"
+ },
+ {
+  "country": "Q754",
+  "legislature": "Q7138943",
+  "label": "Parliament of Trinidad and Tobago",
+  "seats": null,
+  "level": "national",
+  "iso3": "TTO"
+ },
+ {
+  "country": "Q948",
+  "legislature": "Q18342090",
+  "label": "Assembly of the Representatives of the People",
+  "seats": "217",
+  "level": "national",
+  "iso3": "TUN"
+ },
+ {
+  "country": "Q874",
+  "legislature": "Q106506537",
+  "label": "National Council of Turkmenistan",
+  "seats": null,
+  "level": "national",
+  "iso3": "TKM"
+ },
+ {
+  "country": "Q30",
+  "legislature": "Q11268",
+  "label": "United States Congress",
+  "seats": "535",
+  "level": "national",
+  "iso3": "USA"
+ },
+ {
+  "country": "Q212",
+  "legislature": "Q176296",
+  "label": "Verkhovna Rada",
+  "seats": "450",
+  "level": "national",
+  "iso3": "UKR"
+ },
+ {
+  "country": "Q686",
+  "legislature": "Q764201",
+  "label": "Parliament of Vanuatu",
+  "seats": "52",
+  "level": "national",
+  "iso3": "VUT"
+ },
+ {
+  "country": "Q757",
+  "legislature": "Q1138357",
+  "label": "House of Assembly of Saint Vincent and the Grenadines",
+  "seats": "21",
+  "level": "national",
+  "iso3": "VCT"
+ },
+ {
+  "country": "Q1246",
+  "legislature": "Q1246562",
+  "label": "Assembly of the Republic of Kosovo",
+  "seats": "120",
+  "level": "national",
+  "iso3": "XKS"
+ },
+ {
+  "country": "Q683",
+  "legislature": "Q1269555",
+  "label": "Legislative Assembly of Samoa",
+  "seats": "51",
+  "level": "national",
+  "iso3": "WSM"
+ },
+ {
+  "country": "Q77",
+  "legislature": "Q1501988",
+  "label": "General Assembly of Uruguay",
+  "seats": null,
+  "level": "national",
+  "iso3": "URY"
+ },
+ {
+  "country": "Q265",
+  "legislature": "Q1583318",
+  "label": "Oliy Majlis",
+  "seats": "250",
+  "level": "national",
+  "iso3": "UZB"
+ },
+ {
+  "country": "Q717",
+  "legislature": "Q1585014",
+  "label": "National Assembly  of Venezuela",
+  "seats": "285",
+  "level": "national",
+  "iso3": "VEN"
+ },
+ {
+  "country": "Q881",
+  "legislature": "Q1765001",
+  "label": "National Assembly of Vietnam",
+  "seats": "498",
+  "level": "national",
+  "iso3": "VNM"
+ },
+ {
+  "country": "Q953",
+  "legislature": "Q1784088",
+  "label": "National Assembly",
+  "seats": "166",
+  "level": "national",
+  "iso3": "ZMB"
+ },
+ {
+  "country": "Q1036",
+  "legislature": "Q2052850",
+  "label": "Parliament of Uganda",
+  "seats": "529",
+  "level": "national",
+  "iso3": "UGA"
+ },
+ {
+  "country": "Q954",
+  "legislature": "Q2083905",
+  "label": "Parliament of Zimbabwe",
+  "seats": null,
+  "level": "national",
+  "iso3": "ZWE"
+ },
+ {
+  "country": "Q258",
+  "legislature": "Q2185780",
+  "label": "Parliament of South Africa",
+  "seats": null,
+  "level": "national",
+  "iso3": "ZAF"
+ },
+ {
+  "country": "Q237",
+  "legislature": "Q7478146",
+  "label": "Pontifical Commission for the Vatican City State",
+  "seats": "7",
+  "level": "national",
+  "iso3": "VAT"
+ },
+ {
+  "country": "Q805",
+  "legislature": "Q34665845",
+  "label": "Parliament of Yemen",
+  "seats": null,
+  "level": "national",
+  "iso3": "YEM"
+ },
+ {
+  "country": null,
+  "legislature": "Q11005",
+  "parent": "Q11010",
+  "label": "House of Commons",
+  "seats": "650",
+  "level": "chamber",
+  "iso3": "GBR"
+ },
+ {
+  "country": null,
+  "legislature": "Q11007",
+  "parent": "Q11010",
+  "label": "House of Lords",
+  "seats": "808",
+  "level": "chamber",
+  "iso3": "GBR"
+ },
+ {
+  "country": null,
+  "legislature": "Q11701",
+  "parent": "Q11268",
+  "label": "United States House of Representatives",
+  "seats": "435",
+  "level": "chamber",
+  "iso3": "USA"
+ },
+ {
+  "country": null,
+  "legislature": "Q66096",
+  "parent": "Q11268",
+  "label": "United States Senate",
+  "seats": "100",
+  "level": "chamber",
+  "iso3": "USA"
+ },
+ {
+  "country": null,
+  "legislature": "Q630145",
+  "parent": "Q106506537",
+  "label": "Assembly of Turkmenistan",
+  "seats": "125",
+  "level": "chamber",
+  "iso3": "TKM"
+ },
+ {
+  "country": null,
+  "legislature": "Q633872",
+  "parent": "Q1117578",
+  "label": "Senate of the Republic",
+  "seats": "205",
+  "level": "chamber",
+  "iso3": "ITA"
+ },
+ {
+  "country": null,
+  "legislature": "Q841424",
+  "parent": "Q1117578",
+  "label": "Chamber of Deputies of Italy",
+  "seats": "400",
+  "level": "chamber",
+  "iso3": "ITA"
+ },
+ {
+  "country": null,
+  "legislature": "Q949403",
+  "parent": "Q106506537",
+  "label": "Government Council of Turkmenistan",
+  "seats": "56",
+  "level": "chamber",
+  "iso3": "TKM"
+ },
+ {
+  "country": null,
+  "legislature": "Q1347545",
+  "parent": "Q1137059",
+  "label": "Chamber of Representatives",
+  "seats": "150",
+  "level": "chamber",
+  "iso3": "BEL"
+ },
+ {
+  "country": null,
+  "legislature": "Q1355042",
+  "parent": "Q1137059",
+  "label": "Senate of Belgium",
+  "seats": "60",
+  "level": "chamber",
+  "iso3": "BEL"
+ },
+ {
+  "country": null,
+  "legislature": "Q651981",
+  "parent": "Q129821",
+  "label": "Dáil Éireann",
+  "seats": "174",
+  "level": "chamber",
+  "iso3": "IRL"
+ },
+ {
+  "country": null,
+  "legislature": "Q953810",
+  "parent": "Q1288169",
+  "label": "National Council of Slovenia",
+  "seats": "40",
+  "level": "chamber",
+  "iso3": "SVN"
+ },
+ {
+  "country": null,
+  "legislature": "Q1127591",
+  "parent": "Q129821",
+  "label": "Seanad Éireann",
+  "seats": "60",
+  "level": "chamber",
+  "iso3": "IRL"
+ },
+ {
+  "country": null,
+  "legislature": "Q1138354",
+  "parent": "Q1253647",
+  "label": "House of Representatives of Grenada",
+  "seats": "16",
+  "level": "chamber",
+  "iso3": "GRD"
+ },
+ {
+  "country": null,
+  "legislature": "Q1234896",
+  "parent": "Q1320418",
+  "label": "National Assembly",
+  "seats": "123",
+  "level": "chamber",
+  "iso3": "KHM"
+ },
+ {
+  "country": null,
+  "legislature": "Q1254104",
+  "parent": "Q1280751",
+  "label": "Senate of Antigua and Barbuda",
+  "seats": "17",
+  "level": "chamber",
+  "iso3": "ATG"
+ },
+ {
+  "country": null,
+  "legislature": "Q1254591",
+  "parent": "Q1253647",
+  "label": "Senate of Grenada",
+  "seats": "13",
+  "level": "chamber",
+  "iso3": "GRD"
+ },
+ {
+  "country": null,
+  "legislature": "Q1266832",
+  "parent": "Q1280751",
+  "label": "House of Representatives of Antigua and Barbuda",
+  "seats": "19",
+  "level": "chamber",
+  "iso3": "ATG"
+ },
+ {
+  "country": null,
+  "legislature": "Q1568676",
+  "parent": "Q1288169",
+  "label": "National Assembly",
+  "seats": "90",
+  "level": "chamber",
+  "iso3": "SVN"
+ },
+ {
+  "country": null,
+  "legislature": "Q1571756",
+  "parent": "Q1284236",
+  "label": "Chamber of Representatives of Colombia",
+  "seats": "172",
+  "level": "chamber",
+  "iso3": "COL"
+ },
+ {
+  "country": null,
+  "legislature": "Q2398781",
+  "parent": "Q1284236",
+  "label": "Senate of Colombia",
+  "seats": "102",
+  "level": "chamber",
+  "iso3": "COL"
+ },
+ {
+  "country": null,
+  "legislature": "Q3055339",
+  "parent": "Q1320418",
+  "label": "Senate of Cambodia",
+  "seats": "61",
+  "level": "chamber",
+  "iso3": "KHM"
+ },
+ {
+  "country": null,
+  "legislature": "Q20080342",
+  "parent": "Q122635",
+  "label": "House of Representatives of Jamaica",
+  "seats": "63",
+  "level": "chamber",
+  "iso3": "JAM"
+ },
+ {
+  "country": null,
+  "legislature": "Q27897650",
+  "parent": "Q122635",
+  "label": "Senate of Jamaica",
+  "seats": "21",
+  "level": "chamber",
+  "iso3": "JAM"
+ },
+ {
+  "country": null,
+  "legislature": "Q264113",
+  "parent": "Q1484825",
+  "label": "Senate of the Republic",
+  "seats": "128",
+  "level": "chamber",
+  "iso3": "MEX"
+ },
+ {
+  "country": null,
+  "legislature": "Q320303",
+  "parent": "Q1501988",
+  "label": "Chamber of Representatives",
+  "seats": "99",
+  "level": "chamber",
+  "iso3": "URY"
+ },
+ {
+  "country": null,
+  "legislature": "Q678545",
+  "parent": "Q1542985",
+  "label": "House of Representatives of the Philippines",
+  "seats": "292",
+  "level": "chamber",
+  "iso3": "PHL"
+ },
+ {
+  "country": null,
+  "legislature": "Q914226",
+  "parent": "Q1368318",
+  "label": "House of Representatives of Thailand",
+  "seats": "500",
+  "level": "chamber",
+  "iso3": "THA"
+ },
+ {
+  "country": null,
+  "legislature": "Q969494",
+  "parent": "Q1384462",
+  "label": "Senate of Palau",
+  "seats": "9",
+  "level": "chamber",
+  "iso3": "PLW"
+ },
+ {
+  "country": null,
+  "legislature": "Q1149788",
+  "parent": "Q1501988",
+  "label": "Chamber of senators",
+  "seats": "30",
+  "level": "chamber",
+  "iso3": "URY"
+ },
+ {
+  "country": null,
+  "legislature": "Q1418426",
+  "parent": "Q1542985",
+  "label": "Senate of the Philippines",
+  "seats": "24",
+  "level": "chamber",
+  "iso3": "PHL"
+ },
+ {
+  "country": null,
+  "legislature": "Q1701225",
+  "parent": "Q14468380",
+  "label": "National Assembly",
+  "seats": "349",
+  "level": "chamber",
+  "iso3": "KEN"
+ },
+ {
+  "country": null,
+  "legislature": "Q2034424",
+  "parent": "Q1520966",
+  "label": "House of Representatives",
+  "seats": "120",
+  "level": "chamber",
+  "iso3": "NZL"
+ },
+ {
+  "country": null,
+  "legislature": "Q2118228",
+  "parent": "Q1384462",
+  "label": "House of Delegates of Palau",
+  "seats": "16",
+  "level": "chamber",
+  "iso3": "PLW"
+ },
+ {
+  "country": null,
+  "legislature": "Q3014316",
+  "parent": "Q1484825",
+  "label": "Chamber of Deputies",
+  "seats": "500",
+  "level": "chamber",
+  "iso3": "MEX"
+ },
+ {
+  "country": null,
+  "legislature": "Q6978858",
+  "parent": "Q14468380",
+  "label": "Senate of Kenya",
+  "seats": "67",
+  "level": "chamber",
+  "iso3": "KEN"
+ },
+ {
+  "country": null,
+  "legislature": "Q775767",
+  "parent": "Q16878152",
+  "label": "Chamber of People's Representatives",
+  "seats": "100",
+  "level": "chamber",
+  "iso3": "GNQ"
+ },
+ {
+  "country": null,
+  "legislature": "Q1282775",
+  "parent": "Q1563736",
+  "label": "House of Assembly of Saint Lucia",
+  "seats": "17",
+  "level": "chamber",
+  "iso3": "LCA"
+ },
+ {
+  "country": null,
+  "legislature": "Q1512428",
+  "parent": "Q1798607",
+  "label": "Council of the Republic of Belarus",
+  "seats": "64",
+  "level": "chamber",
+  "iso3": "BLR"
+ },
+ {
+  "country": null,
+  "legislature": "Q1563075",
+  "parent": "Q1563736",
+  "label": "Senate of Saint Lucia",
+  "seats": "11",
+  "level": "chamber",
+  "iso3": "LCA"
+ },
+ {
+  "country": null,
+  "legislature": "Q1649622",
+  "parent": "Q1798607",
+  "label": "House of Representatives",
+  "seats": "110",
+  "level": "chamber",
+  "iso3": "BLR"
+ },
+ {
+  "country": null,
+  "legislature": "Q2117711",
+  "parent": "Q1583318",
+  "label": "Senate of Uzbekistan",
+  "seats": "100",
+  "level": "chamber",
+  "iso3": "UZB"
+ },
+ {
+  "country": null,
+  "legislature": "Q2948139",
+  "parent": "Q1572486",
+  "label": "House of Assembly",
+  "seats": "39",
+  "level": "chamber",
+  "iso3": "BHS"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510833",
+  "parent": "Q1572486",
+  "label": "Senate of the Bahamas",
+  "seats": "16",
+  "level": "chamber",
+  "iso3": "BHS"
+ },
+ {
+  "country": null,
+  "legislature": "Q6518225",
+  "parent": "Q1583318",
+  "label": "Legislative Chamber of Uzbekistan",
+  "seats": "150",
+  "level": "chamber",
+  "iso3": "UZB"
+ },
+ {
+  "country": null,
+  "legislature": "Q14759322",
+  "parent": "Q16878152",
+  "label": "Senate of Equatorial Guinea",
+  "seats": "70",
+  "level": "chamber",
+  "iso3": "GNQ"
+ },
+ {
+  "country": null,
+  "legislature": "Q21078126",
+  "parent": "Q176597",
+  "label": "House of the People",
+  "seats": "261",
+  "level": "chamber",
+  "iso3": "SOM"
+ },
+ {
+  "country": null,
+  "legislature": "Q25683566",
+  "parent": "Q176597",
+  "label": "Upper House of Somalia",
+  "seats": "54",
+  "level": "chamber",
+  "iso3": "SOM"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "293",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "302",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "319",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "325",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "330",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "341",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "343",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "347",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q320306",
+  "parent": "Q1813360",
+  "label": "Chamber of Deputies of Romania",
+  "seats": "380",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q827490",
+  "parent": "Q1965042",
+  "label": "Senate of Belize",
+  "seats": "13",
+  "level": "chamber",
+  "iso3": "BLZ"
+ },
+ {
+  "country": null,
+  "legislature": "Q827805",
+  "parent": "Q1965042",
+  "label": "House of Representatives",
+  "seats": "31",
+  "level": "chamber",
+  "iso3": "BLZ"
+ },
+ {
+  "country": null,
+  "legislature": "Q1466018",
+  "parent": "Q1813360",
+  "label": "Senate",
+  "seats": "106",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q1466018",
+  "parent": "Q1813360",
+  "label": "Senate",
+  "seats": "123",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q1466018",
+  "parent": "Q1813360",
+  "label": "Senate",
+  "seats": "134",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q1466018",
+  "parent": "Q1813360",
+  "label": "Senate",
+  "seats": "135",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q1466018",
+  "parent": "Q1813360",
+  "label": "Senate",
+  "seats": "140",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q1466018",
+  "parent": "Q1813360",
+  "label": "Senate",
+  "seats": "142",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q1466018",
+  "parent": "Q1813360",
+  "label": "Senate",
+  "seats": "155",
+  "level": "chamber",
+  "iso3": "ROU"
+ },
+ {
+  "country": null,
+  "legislature": "Q2119458",
+  "parent": "Q1968468",
+  "label": "Senate of Chile",
+  "seats": "50",
+  "level": "chamber",
+  "iso3": "CHL"
+ },
+ {
+  "country": null,
+  "legislature": "Q2119518",
+  "parent": "Q1968468",
+  "label": "Chamber of Deputies",
+  "seats": "155",
+  "level": "chamber",
+  "iso3": "CHL"
+ },
+ {
+  "country": null,
+  "legislature": "Q2948392",
+  "parent": "Q1968458",
+  "label": "Senate of Bolivia",
+  "seats": "36",
+  "level": "chamber",
+  "iso3": "BOL"
+ },
+ {
+  "country": null,
+  "legislature": "Q20081431",
+  "parent": "Q1968458",
+  "label": "Chamber of Deputies of Bolivia",
+  "seats": "130",
+  "level": "chamber",
+  "iso3": "BOL"
+ },
+ {
+  "country": null,
+  "legislature": "Q98964",
+  "parent": "Q2102558",
+  "label": "Sejm of the Republic of Poland",
+  "seats": "460",
+  "level": "chamber",
+  "iso3": "POL"
+ },
+ {
+  "country": null,
+  "legislature": "Q98975",
+  "parent": "Q2102558",
+  "label": "Senate of Poland",
+  "seats": "100",
+  "level": "chamber",
+  "iso3": "POL"
+ },
+ {
+  "country": null,
+  "legislature": "Q240823",
+  "parent": "Q2185780",
+  "label": "National Assembly of South Africa",
+  "seats": "400",
+  "level": "chamber",
+  "iso3": "ZAF"
+ },
+ {
+  "country": null,
+  "legislature": "Q320265",
+  "parent": "Q2347172",
+  "label": "Chamber of Deputies of the Parliament of the Czech Republic",
+  "seats": "200",
+  "level": "chamber",
+  "iso3": "CZE"
+ },
+ {
+  "country": null,
+  "legislature": "Q320290",
+  "parent": "Q2511660",
+  "label": "Chamber of Deputies",
+  "seats": "80",
+  "level": "chamber",
+  "iso3": "PRY"
+ },
+ {
+  "country": null,
+  "legislature": "Q389423",
+  "parent": "Q2347172",
+  "label": "Senate of the Czech Republic",
+  "seats": "81",
+  "level": "chamber",
+  "iso3": "CZE"
+ },
+ {
+  "country": null,
+  "legislature": "Q539149",
+  "parent": "Q219692",
+  "label": "Congress of Deputies",
+  "seats": "350",
+  "level": "chamber",
+  "iso3": "ESP"
+ },
+ {
+  "country": null,
+  "legislature": "Q548911",
+  "parent": "Q202384",
+  "label": "House of Councillors to the Emperor",
+  "seats": "248",
+  "level": "chamber",
+  "iso3": "JPN"
+ },
+ {
+  "country": null,
+  "legislature": "Q570619",
+  "parent": "Q2565909",
+  "label": "House of Assembly of Barbados",
+  "seats": "30",
+  "level": "chamber",
+  "iso3": "BRB"
+ },
+ {
+  "country": null,
+  "legislature": "Q586461",
+  "parent": "Q2565909",
+  "label": "Senate of Barbados",
+  "seats": "21",
+  "level": "chamber",
+  "iso3": "BRB"
+ },
+ {
+  "country": null,
+  "legislature": "Q659211",
+  "parent": "Q2083905",
+  "label": "Senate of Zimbabwe",
+  "seats": "40",
+  "level": "chamber",
+  "iso3": "ZWE"
+ },
+ {
+  "country": null,
+  "legislature": "Q659587",
+  "parent": "Q202384",
+  "label": "House of Representatives",
+  "seats": "465",
+  "level": "chamber",
+  "iso3": "JPN"
+ },
+ {
+  "country": null,
+  "legislature": "Q659587",
+  "parent": "Q202384",
+  "label": "House of Representatives",
+  "seats": "475",
+  "level": "chamber",
+  "iso3": "JPN"
+ },
+ {
+  "country": null,
+  "legislature": "Q679245",
+  "parent": "Q2584535",
+  "label": "Shura Council",
+  "seats": "270",
+  "level": "chamber",
+  "iso3": "EGY"
+ },
+ {
+  "country": null,
+  "legislature": "Q855343",
+  "parent": "Q219692",
+  "label": "Senate of Spain",
+  "seats": "266",
+  "level": "chamber",
+  "iso3": "ESP"
+ },
+ {
+  "country": null,
+  "legislature": "Q967407",
+  "parent": "Q257899",
+  "label": "House of Federation",
+  "seats": "112",
+  "level": "chamber",
+  "iso3": "ETH"
+ },
+ {
+  "country": null,
+  "legislature": "Q1133185",
+  "parent": "Q257899",
+  "label": "House of Peoples' Representatives",
+  "seats": "547",
+  "level": "chamber",
+  "iso3": "ETH"
+ },
+ {
+  "country": null,
+  "legislature": "Q1501976",
+  "parent": "Q2584535",
+  "label": "House of Representatives",
+  "seats": "596",
+  "level": "chamber",
+  "iso3": "EGY"
+ },
+ {
+  "country": null,
+  "legislature": "Q1631396",
+  "parent": "Q2083905",
+  "label": "National Assembly of Zimbabwe",
+  "seats": "210",
+  "level": "chamber",
+  "iso3": "ZWE"
+ },
+ {
+  "country": null,
+  "legislature": "Q1634099",
+  "parent": "Q25039919",
+  "label": "National Assembly of Cameroon",
+  "seats": "180",
+  "level": "chamber",
+  "iso3": "CMR"
+ },
+ {
+  "country": null,
+  "legislature": "Q2119404",
+  "parent": "Q2511660",
+  "label": "Senate of Paraguay",
+  "seats": "45",
+  "level": "chamber",
+  "iso3": "PRY"
+ },
+ {
+  "country": null,
+  "legislature": "Q2119484",
+  "parent": "Q2185780",
+  "label": "National Council of Provinces",
+  "seats": "90",
+  "level": "chamber",
+  "iso3": "ZAF"
+ },
+ {
+  "country": null,
+  "legislature": "Q2579023",
+  "parent": "Q2080399",
+  "label": "National Assembly of Bhutan",
+  "seats": "47",
+  "level": "chamber",
+  "iso3": "BTN"
+ },
+ {
+  "country": null,
+  "legislature": "Q2668484",
+  "parent": "Q2080399",
+  "label": "National Council of Bhutan",
+  "seats": "25",
+  "level": "chamber",
+  "iso3": "BTN"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510836",
+  "parent": "Q25039919",
+  "label": "Senate of Cameroon",
+  "seats": "100",
+  "level": "chamber",
+  "iso3": "CMR"
+ },
+ {
+  "country": null,
+  "legislature": "Q9390763",
+  "parent": "Q2011165",
+  "label": "Assembly of Representatives",
+  "seats": "63",
+  "level": "chamber",
+  "iso3": "TJK"
+ },
+ {
+  "country": null,
+  "legislature": "Q19921131",
+  "parent": "Q2011165",
+  "label": "National Assembly of Tajikistan",
+  "seats": "33",
+  "level": "chamber",
+  "iso3": "TJK"
+ },
+ {
+  "country": null,
+  "legislature": "Q64744338",
+  "parent": "Q2584535",
+  "label": "Senate of Egypt",
+  "seats": "300",
+  "level": "chamber",
+  "iso3": "EGY"
+ },
+ {
+  "country": null,
+  "legislature": "Q320268",
+  "parent": "Q2604031",
+  "label": "House of Representatives of Bosnia and Herzegovina",
+  "seats": "42",
+  "level": "chamber",
+  "iso3": "BIH"
+ },
+ {
+  "country": null,
+  "legislature": "Q633590",
+  "parent": "Q3142337",
+  "label": "People's National Assembly",
+  "seats": "407",
+  "level": "chamber",
+  "iso3": "DZA"
+ },
+ {
+  "country": null,
+  "legislature": "Q665693",
+  "parent": "Q2635070",
+  "label": "House of Representatives of Nigeria",
+  "seats": "360",
+  "level": "chamber",
+  "iso3": "NGA"
+ },
+ {
+  "country": null,
+  "legislature": "Q783330",
+  "parent": "Q382118",
+  "label": "Australian Senate",
+  "seats": "76",
+  "level": "chamber",
+  "iso3": "AUS"
+ },
+ {
+  "country": null,
+  "legislature": "Q783401",
+  "parent": "Q382118",
+  "label": "Australian House of Representatives",
+  "seats": "151",
+  "level": "chamber",
+  "iso3": "AUS"
+ },
+ {
+  "country": null,
+  "legislature": "Q1207092",
+  "parent": "Q2986392",
+  "label": "Dewan Rakyat",
+  "seats": "222",
+  "level": "chamber",
+  "iso3": "MYS"
+ },
+ {
+  "country": null,
+  "legislature": "Q1207095",
+  "parent": "Q2986392",
+  "label": "Dewan Negara",
+  "seats": "70",
+  "level": "chamber",
+  "iso3": "MYS"
+ },
+ {
+  "country": null,
+  "legislature": "Q1247199",
+  "parent": "Q2995409",
+  "label": "Mäjilis",
+  "seats": "107",
+  "level": "chamber",
+  "iso3": "KAZ"
+ },
+ {
+  "country": null,
+  "legislature": "Q1316045",
+  "parent": "Q2995409",
+  "label": "Senate of Kazakhstan",
+  "seats": "47",
+  "level": "chamber",
+  "iso3": "KAZ"
+ },
+ {
+  "country": null,
+  "legislature": "Q1334620",
+  "parent": "Q3242616",
+  "label": "Consultative Council of Bahrain",
+  "seats": "40",
+  "level": "chamber",
+  "iso3": "BHR"
+ },
+ {
+  "country": null,
+  "legislature": "Q1484102",
+  "parent": "Q34665845",
+  "label": "House of Representatives",
+  "seats": "301",
+  "level": "chamber",
+  "iso3": "YEM"
+ },
+ {
+  "country": null,
+  "legislature": "Q1518223",
+  "parent": "Q2665089",
+  "label": "National Assembly (Pakistan)",
+  "seats": "342",
+  "level": "chamber",
+  "iso3": "PAK"
+ },
+ {
+  "country": null,
+  "legislature": "Q1572773",
+  "parent": "Q3004884",
+  "label": "House of Representatives of Morocco",
+  "seats": "395",
+  "level": "chamber",
+  "iso3": "MAR"
+ },
+ {
+  "country": null,
+  "legislature": "Q1573929",
+  "parent": "Q27881072",
+  "label": "National Assembly",
+  "seats": "255",
+  "level": "chamber",
+  "iso3": "CIV"
+ },
+ {
+  "country": null,
+  "legislature": "Q1574334",
+  "parent": "Q282928",
+  "label": "National Assembly",
+  "seats": "500",
+  "level": "chamber",
+  "iso3": "COD"
+ },
+ {
+  "country": null,
+  "legislature": "Q1585629",
+  "parent": "Q339033",
+  "label": "Palestinian National Council",
+  "seats": "350",
+  "level": "chamber",
+  "iso3": "PSE"
+ },
+ {
+  "country": null,
+  "legislature": "Q2119357",
+  "parent": "Q3363019",
+  "label": "Amyotha Hluttaw",
+  "seats": "224",
+  "level": "chamber",
+  "iso3": "MMR"
+ },
+ {
+  "country": null,
+  "legislature": "Q2119509",
+  "parent": "Q3142337",
+  "label": "Council of the Nation",
+  "seats": "174",
+  "level": "chamber",
+  "iso3": "DZA"
+ },
+ {
+  "country": null,
+  "legislature": "Q2571392",
+  "parent": "Q2665089",
+  "label": "Senate of Pakistan",
+  "seats": "104",
+  "level": "chamber",
+  "iso3": "PAK"
+ },
+ {
+  "country": null,
+  "legislature": "Q2718547",
+  "parent": "Q2604031",
+  "label": "House of Peoples of Bosnia and Herzegovina",
+  "seats": "15",
+  "level": "chamber",
+  "iso3": "BIH"
+ },
+ {
+  "country": null,
+  "legislature": "Q2718576",
+  "parent": "Q3004884",
+  "label": "House of Councillors of Morocco",
+  "seats": "120",
+  "level": "chamber",
+  "iso3": "MAR"
+ },
+ {
+  "country": null,
+  "legislature": "Q2993611",
+  "parent": "Q2635070",
+  "label": "Senate of Nigeria",
+  "seats": "109",
+  "level": "chamber",
+  "iso3": "NGA"
+ },
+ {
+  "country": null,
+  "legislature": "Q3379823",
+  "parent": "Q3363019",
+  "label": "House of Representatives",
+  "seats": "440",
+  "level": "chamber",
+  "iso3": "MMR"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510889",
+  "parent": "Q282928",
+  "label": "Senate of the Democratic Republic of the Congo",
+  "seats": "109",
+  "level": "chamber",
+  "iso3": "COD"
+ },
+ {
+  "country": null,
+  "legislature": "Q4118178",
+  "parent": "Q3242616",
+  "label": "Council of Representatives",
+  "seats": "40",
+  "level": "chamber",
+  "iso3": "BHR"
+ },
+ {
+  "country": null,
+  "legislature": "Q12239042",
+  "parent": "Q34665845",
+  "label": "Shura Council",
+  "seats": "111",
+  "level": "chamber",
+  "iso3": "YEM"
+ },
+ {
+  "country": null,
+  "legislature": "Q27881014",
+  "parent": "Q27881072",
+  "label": "Senate",
+  "seats": "99",
+  "level": "chamber",
+  "iso3": "CIV"
+ },
+ {
+  "country": null,
+  "legislature": "Q186473",
+  "parent": "Q457869",
+  "label": "Federation Council",
+  "seats": "200",
+  "level": "chamber",
+  "iso3": "RUS"
+ },
+ {
+  "country": null,
+  "legislature": "Q320292",
+  "parent": "Q4162795",
+  "label": "Chamber of Deputies",
+  "seats": "80",
+  "level": "chamber",
+  "iso3": "RWA"
+ },
+ {
+  "country": null,
+  "legislature": "Q383590",
+  "parent": "Q475689",
+  "label": "House of Commons",
+  "seats": "343",
+  "level": "chamber",
+  "iso3": "CAN"
+ },
+ {
+  "country": null,
+  "legislature": "Q557150",
+  "parent": "Q4817650",
+  "label": "Federal Council of Austria",
+  "seats": "60",
+  "level": "chamber",
+  "iso3": "AUT"
+ },
+ {
+  "country": null,
+  "legislature": "Q715641",
+  "parent": "Q457869",
+  "label": "State Duma",
+  "seats": "450",
+  "level": "chamber",
+  "iso3": "RUS"
+ },
+ {
+  "country": null,
+  "legislature": "Q818704",
+  "parent": "Q5176472",
+  "label": "Consultative Assembly of Oman",
+  "seats": "90",
+  "level": "chamber",
+  "iso3": "OMN"
+ },
+ {
+  "country": null,
+  "legislature": "Q841180",
+  "parent": "Q475689",
+  "label": "Senate of Canada",
+  "seats": "105",
+  "level": "chamber",
+  "iso3": "CAN"
+ },
+ {
+  "country": null,
+  "legislature": "Q871363",
+  "parent": "Q4817650",
+  "label": "National Council of Austria",
+  "seats": "183",
+  "level": "chamber",
+  "iso3": "AUT"
+ },
+ {
+  "country": null,
+  "legislature": "Q927191",
+  "parent": "Q4345419",
+  "label": "Senate of Lesotho",
+  "seats": "33",
+  "level": "chamber",
+  "iso3": "LSO"
+ },
+ {
+  "country": null,
+  "legislature": "Q1137584",
+  "parent": "Q4345418",
+  "label": "House of Representatives",
+  "seats": "73",
+  "level": "chamber",
+  "iso3": "LBR"
+ },
+ {
+  "country": null,
+  "legislature": "Q1138713",
+  "parent": "Q4345419",
+  "label": "National Assembly",
+  "seats": "120",
+  "level": "chamber",
+  "iso3": "LSO"
+ },
+ {
+  "country": null,
+  "legislature": "Q1141206",
+  "parent": "Q3919000",
+  "label": "National Assembly",
+  "seats": "160",
+  "level": "chamber",
+  "iso3": "MDG"
+ },
+ {
+  "country": null,
+  "legislature": "Q1142439",
+  "parent": "Q4345418",
+  "label": "Senate of Liberia",
+  "seats": "30",
+  "level": "chamber",
+  "iso3": "LBR"
+ },
+ {
+  "country": null,
+  "legislature": "Q1454821",
+  "parent": "Q5018721",
+  "label": "Council of States",
+  "seats": "100",
+  "level": "chamber",
+  "iso3": "SSD"
+ },
+ {
+  "country": null,
+  "legislature": "Q1769673",
+  "parent": "Q4167580",
+  "label": "National Assembly",
+  "seats": "104",
+  "level": "chamber",
+  "iso3": "NAM"
+ },
+ {
+  "country": null,
+  "legislature": "Q1968103",
+  "parent": "Q5018721",
+  "label": "National Legislative Assembly",
+  "seats": "550",
+  "level": "chamber",
+  "iso3": "SSD"
+ },
+ {
+  "country": null,
+  "legislature": "Q1969272",
+  "parent": "Q4167580",
+  "label": "National Council of Namibia",
+  "seats": "42",
+  "level": "chamber",
+  "iso3": "NAM"
+ },
+ {
+  "country": null,
+  "legislature": "Q1969545",
+  "parent": "Q4345413",
+  "label": "National Assembly",
+  "seats": "143",
+  "level": "chamber",
+  "iso3": "GAB"
+ },
+ {
+  "country": null,
+  "legislature": "Q1969569",
+  "parent": "Q4902948",
+  "label": "National Assembly",
+  "seats": "426",
+  "level": "chamber",
+  "iso3": "SDN"
+ },
+ {
+  "country": null,
+  "legislature": "Q1969587",
+  "parent": "Q4345421",
+  "label": "National Assembly",
+  "seats": "153",
+  "level": "chamber",
+  "iso3": "COG"
+ },
+ {
+  "country": null,
+  "legislature": "Q2117607",
+  "parent": "Q5176472",
+  "label": "state council of Oman",
+  "seats": "86",
+  "level": "chamber",
+  "iso3": "OMN"
+ },
+ {
+  "country": null,
+  "legislature": "Q2993867",
+  "parent": "Q4902948",
+  "label": "Council of States",
+  "seats": "32",
+  "level": "chamber",
+  "iso3": "SDN"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510840",
+  "parent": "Q4345421",
+  "label": "Senate",
+  "seats": "52",
+  "level": "chamber",
+  "iso3": "COG"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510846",
+  "parent": "Q4345413",
+  "label": "Senate",
+  "seats": "102",
+  "level": "chamber",
+  "iso3": "GAB"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510853",
+  "parent": "Q3919000",
+  "label": "Senate",
+  "seats": "18",
+  "level": "chamber",
+  "iso3": "MDG"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510861",
+  "parent": "Q4162795",
+  "label": "Senate of Rwanda",
+  "seats": "26",
+  "level": "chamber",
+  "iso3": "RWA"
+ },
+ {
+  "country": null,
+  "legislature": "Q5915308",
+  "parent": "Q3896143",
+  "label": "House of Representatives",
+  "seats": "275",
+  "level": "chamber",
+  "iso3": "NPL"
+ },
+ {
+  "country": null,
+  "legislature": "Q8349995",
+  "parent": "Q3896143",
+  "label": "National Assembly",
+  "seats": "59",
+  "level": "chamber",
+  "iso3": "NPL"
+ },
+ {
+  "country": null,
+  "legislature": "Q193582",
+  "parent": "Q632552",
+  "label": "National Assembly",
+  "seats": "577",
+  "level": "chamber",
+  "iso3": "FRA"
+ },
+ {
+  "country": null,
+  "legislature": "Q215987",
+  "parent": "Q632552",
+  "label": "Senate",
+  "seats": "348",
+  "level": "chamber",
+  "iso3": "FRA"
+ },
+ {
+  "country": null,
+  "legislature": "Q230003",
+  "parent": "Q695252",
+  "label": "Lok Sabha",
+  "seats": "545",
+  "level": "chamber",
+  "iso3": "IND"
+ },
+ {
+  "country": null,
+  "legislature": "Q244730",
+  "parent": "Q695252",
+  "label": "Rajya Sabha",
+  "seats": "233",
+  "level": "chamber",
+  "iso3": "IND"
+ },
+ {
+  "country": null,
+  "legislature": "Q320280",
+  "parent": "Q595411",
+  "label": "Chamber of Deputies",
+  "seats": "183",
+  "level": "chamber",
+  "iso3": "DOM"
+ },
+ {
+  "country": null,
+  "legislature": "Q609037",
+  "parent": "Q684719",
+  "label": "Council of States of Switzerland",
+  "seats": "46",
+  "level": "chamber",
+  "iso3": "CHE"
+ },
+ {
+  "country": null,
+  "legislature": "Q629133",
+  "parent": "Q646190",
+  "label": "Chamber of Deputies of Argentina",
+  "seats": "257",
+  "level": "chamber",
+  "iso3": "ARG"
+ },
+ {
+  "country": null,
+  "legislature": "Q676078",
+  "parent": "Q684719",
+  "label": "National Council of Switzerland",
+  "seats": "200",
+  "level": "chamber",
+  "iso3": "CHE"
+ },
+ {
+  "country": null,
+  "legislature": "Q720003",
+  "parent": "Q7138930",
+  "label": "National Assembly",
+  "seats": "121",
+  "level": "chamber",
+  "iso3": "BDI"
+ },
+ {
+  "country": null,
+  "legislature": "Q2117771",
+  "parent": "Q7138942",
+  "label": "Senate of Eswatini",
+  "seats": "30",
+  "level": "chamber",
+  "iso3": "SWZ"
+ },
+ {
+  "country": null,
+  "legislature": "Q2118303",
+  "parent": "Q646190",
+  "label": "Argentine Senate",
+  "seats": "72",
+  "level": "chamber",
+  "iso3": "ARG"
+ },
+ {
+  "country": null,
+  "legislature": "Q2119267",
+  "parent": "Q595411",
+  "label": "Senate of the Dominican Republic",
+  "seats": "32",
+  "level": "chamber",
+  "iso3": "DOM"
+ },
+ {
+  "country": null,
+  "legislature": "Q2145199",
+  "parent": "Q7138943",
+  "label": "House of Representatives",
+  "seats": "41",
+  "level": "chamber",
+  "iso3": "TTO"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510838",
+  "parent": "Q7138930",
+  "label": "Senate",
+  "seats": "39",
+  "level": "chamber",
+  "iso3": "BDI"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510869",
+  "parent": "Q7138943",
+  "label": "Senate of Trinidad and Tobago",
+  "seats": "31",
+  "level": "chamber",
+  "iso3": "TTO"
+ },
+ {
+  "country": null,
+  "legislature": "Q5914707",
+  "parent": "Q7138942",
+  "label": "House of Assembly of Eswatini",
+  "seats": "70",
+  "level": "chamber",
+  "iso3": "SWZ"
+ },
+ {
+  "country": null,
+  "legislature": "Q320287",
+  "parent": "Q742110",
+  "label": "Chamber of Deputies",
+  "seats": "119",
+  "level": "chamber",
+  "iso3": "HTI"
+ },
+ {
+  "country": null,
+  "legislature": "Q320304",
+  "parent": "Q820697",
+  "label": "House of Representatives of Jordan",
+  "seats": "150",
+  "level": "chamber",
+  "iso3": "JOR"
+ },
+ {
+  "country": null,
+  "legislature": "Q1834804",
+  "parent": "Q949699",
+  "label": "Chamber of Deputies",
+  "seats": "513",
+  "level": "chamber",
+  "iso3": "BRA"
+ },
+ {
+  "country": null,
+  "legislature": "Q2118693",
+  "parent": "Q818711",
+  "label": "Regional Representative Council",
+  "seats": "152",
+  "level": "chamber",
+  "iso3": "IDN"
+ },
+ {
+  "country": null,
+  "legislature": "Q2119413",
+  "parent": "Q949699",
+  "label": "Federal Senate of Brazil",
+  "seats": "81",
+  "level": "chamber",
+  "iso3": "BRA"
+ },
+ {
+  "country": null,
+  "legislature": "Q2670027",
+  "parent": "Q818711",
+  "label": "the House of Representatives of the Republic of Indonesia",
+  "seats": "580",
+  "level": "chamber",
+  "iso3": "IDN"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510849",
+  "parent": "Q742110",
+  "label": "Senate of Haiti",
+  "seats": "30",
+  "level": "chamber",
+  "iso3": "HTI"
+ },
+ {
+  "country": null,
+  "legislature": "Q3510854",
+  "parent": "Q820697",
+  "label": "Senate of Jordan",
+  "seats": "65",
+  "level": "chamber",
+  "iso3": "JOR"
+ }
+]

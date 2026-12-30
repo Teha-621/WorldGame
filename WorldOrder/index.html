@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#303B49" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
+    <title>WORLD ORDER — Global Strategy</title>
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Spectral:wght@600;700&display=swap" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="./styles.css?v=36" />
+    <link rel="stylesheet" href="./theme.css?v=1" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Permanent top bar -->
+      <header class="topbar" role="banner">
+        <div class="topbar-left">
+          <button class="brand-btn" id="brand-btn" type="button" title="Campaign menu" aria-label="Open campaign menu">
+            <span class="brand-mark">WO</span>
+            <span class="brand-label"><strong>WORLD <em>ORDER</em></strong><small>GEOPOLITICAL COMMAND</small></span>
+          </button>
+          <span class="topbar-divider" aria-hidden="true"></span>
+          <button class="nation-pill" id="nation-pill" type="button" title="Open national overview">
+            <span class="nation-flag" id="top-flag" aria-hidden="true"></span>
+            <span class="nation-meta">
+              <span class="nation-name" id="top-name">No nation</span>
+              <span class="nation-sub" id="top-sub">Start or continue a campaign</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="topbar-metrics" aria-label="National indicators">
+          <div class="kpi-cell hide-lg" id="kpi-gdp"><span data-icon="gdp"></span><div class="kpi-text"><span class="kpi-label">GDP</span><span class="kpi-val" id="top-gdp">—</span></div></div>
+          <div class="kpi-cell hide-lg" id="kpi-treasury"><span data-icon="treasury"></span><div class="kpi-text"><span class="kpi-label">Treasury</span><span class="kpi-val" id="top-treasury">—</span></div></div>
+          <div class="kpi-cell hide-lg" id="kpi-pop"><span data-icon="population"></span><div class="kpi-text"><span class="kpi-label">Population</span><span class="kpi-val" id="top-pop">—</span></div></div>
+          <div class="kpi-cell" id="kpi-approval"><span data-icon="approval"></span><div class="kpi-text"><span class="kpi-label">Approval</span><span class="kpi-val" id="top-approval">—</span></div></div>
+          <div class="kpi-cell" id="kpi-stability"><span data-icon="stability"></span><div class="kpi-text"><span class="kpi-label">Stability</span><span class="kpi-val" id="top-stability">—</span></div></div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="clock-module">
+            <div class="clock-date-wrap">
+              <span class="clock-date" id="sim-date">—</span>
+              <span class="clock-state" id="sim-state">PAUSED</span>
+            </div>
+            <div class="speed-segmented" id="speed-control" role="group" aria-label="Simulation speed">
+              <button class="speed-seg-btn pause-btn" type="button" data-speed="0" data-icon="pause" title="Pause simulation" aria-label="Pause simulation"></button>
+              <button class="speed-seg-btn" type="button" data-speed="1" title="Normal speed">1×</button>
+              <button class="speed-seg-btn" type="button" data-speed="2" title="Speed 2×">2×</button>
+              <button class="speed-seg-btn" type="button" data-speed="5" title="Speed 5×">5×</button>
+              <button class="speed-seg-btn" type="button" data-speed="10" title="Speed 10×">10×</button>
+            </div>
+          </div>
+          <button class="top-icon-btn" id="notification-toggle" type="button" title="Notifications" aria-label="Open notifications" aria-expanded="false">
+            <span data-icon="bell"></span>
+            <span class="badge-count" id="notification-badge" hidden>0</span>
+          </button>
+          <button class="top-icon-btn" id="settings-toggle" type="button" title="Campaign settings" aria-label="Open campaign settings" aria-expanded="false">
+            <span data-icon="settings"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Permanent left navigation rail -->
+      <aside class="left-rail" aria-label="National sections">
+        <div class="rail-top">
+          <span class="rail-heading">Command</span>
+          <button class="rail-collapse-btn" id="rail-collapse" type="button" title="Collapse sidebar" aria-label="Collapse sidebar" data-icon="chevronLeft"></button>
+        </div>
+        <nav class="rail-nav" id="rail-nav"></nav>
+        <div class="rail-footer">
+          <span class="rail-status-dot" id="atlas-status-dot"></span>
+          <span class="rail-footer-text" id="atlas-status-text">Loading world atlas…</span>
+        </div>
+      </aside>
+
+      <!-- World map stage -->
+      <main class="map-stage" id="map-frame">
+        <div id="map" aria-label="World map"></div>
+
+        <div class="map-top-controls">
+          <div class="map-banner">
+            <div class="map-banner-title" id="map-banner-title">POLITICAL BOUNDARIES</div>
+            <div class="map-banner-sub" id="map-banner-sub">Select a country on the map to open its profile</div>
+          </div>
+          <div class="map-tools-right">
+            <div class="search-box" id="search-box">
+              <div class="search-input-wrap">
+                <span data-icon="search"></span>
+                <input id="country-search" type="search" placeholder="Find a country…" autocomplete="off" spellcheck="false" aria-label="Search countries" />
+              </div>
+              <div class="search-results" id="search-results" hidden></div>
+            </div>
+            <div class="map-zoom-strip" role="group" aria-label="Map controls">
+              <button class="map-zoom-btn" id="map-zoom-in" type="button" title="Zoom in" aria-label="Zoom in" data-icon="plus"></button>
+              <button class="map-zoom-btn" id="map-zoom-out" type="button" title="Zoom out" aria-label="Zoom out" data-icon="minus"></button>
+              <button class="map-zoom-btn" id="map-reset-view" type="button" title="Reset map view" aria-label="Reset map view" data-icon="target"></button>
+              <button class="map-zoom-btn" id="map-fullscreen" type="button" title="Toggle fullscreen" aria-label="Toggle fullscreen" data-icon="expand"></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-legend" aria-hidden="true">
+          <span id="legend-label">POLITICAL BOUNDARIES</span>
+          <span class="legend-bar" id="legend-bar"></span>
+        </div>
+
+        <div class="map-toast-status" id="map-status" role="status" aria-live="polite">LOADING WORLD ATLAS…</div>
+
+        <aside class="country-profile-panel is-hidden" id="country-profile" aria-label="Country profile"></aside>
+      </main>
+
+      <!-- Bottom map-mode bar -->
+      <footer class="bottombar">
+        <div class="map-modes-strip" id="map-modes" role="group" aria-label="Map modes"></div>
+        <div class="bottombar-meta">
+          <span><kbd>Space</kbd> pause / resume</span>
+          <span><kbd>Esc</kbd> close panel</span>
+        </div>
+      </footer>
+
+      <!-- Mobile bottom navigation -->
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Sections"></nav>
+
+      <!-- Shared modal window shell -->
+      <div class="window-backdrop" id="window-backdrop" aria-hidden="true">
+        <div class="game-window" id="game-window" role="dialog" aria-modal="true" aria-label="Management window"></div>
+      </div>
+    </div>
+
+    <!-- Notification popover -->
+    <section class="popover-panel" id="notifications-popover" aria-label="Notifications" hidden>
+      <div class="popover-head">
+        <strong>Notifications</strong>
+        <button class="cp-close" id="notifications-close" type="button" aria-label="Close notifications" data-icon="close"></button>
+      </div>
+      <div class="popover-body" id="notification-list"></div>
+    </section>
+
+    <!-- Settings popover -->
+    <section class="popover-panel" id="settings-popover" aria-label="Campaign settings" hidden>
+      <div class="popover-head">
+        <strong>Campaign settings</strong>
+        <button class="cp-close" id="settings-close" type="button" aria-label="Close settings" data-icon="close"></button>
+      </div>
+      <div class="popover-body">
+        <button class="btn btn-primary" id="save-world" type="button"><span data-icon="save"></span> Save campaign</button>
+        <button class="btn btn-secondary" id="load-world" type="button"><span data-icon="load"></span> Load saved campaign</button>
+        <button class="btn btn-secondary" id="settings-collapse" type="button"><span data-icon="layers"></span> Collapse / expand sidebar</button>
+        <button class="btn btn-ghost" id="return-menu" type="button"><span data-icon="map"></span> Return to title menu</button>
+        <p class="note-line" id="save-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Toast stack -->
+    <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+
+    <!-- Title / campaign menu -->
+    <div class="game-menu" id="game-menu" role="dialog" aria-modal="true" aria-label="World Order menu">
+      <div class="game-menu-frame">
+        <div class="menu-crest">
+          <div class="crest-emblem">WO</div>
+          <div class="crest-text">
+            <div class="crest-title">WORLD <span>ORDER</span></div>
+            <div class="crest-sub">Geopolitical command simulator</div>
+          </div>
+        </div>
+
+        <section class="menu-screen" id="menu-home-screen">
+          <div class="menu-eyebrow">Campaign briefing</div>
+          <h1>Lead a nation through a changing world.</h1>
+          <p class="menu-copy">Steer the economy, government, diplomacy and military of a real country. Every indicator is driven by live scenario data and the choices you make.</p>
+          <div class="menu-actions-row">
+            <button class="btn btn-primary btn-lg" id="menu-play" type="button">Play</button>
+            <button class="btn btn-secondary btn-lg" id="menu-continue" type="button">Continue campaign</button>
+          </div>
+          <div class="menu-feedback" id="menu-save-summary">No saved campaign found. Start a new game to begin.</div>
+        </section>
+
+        <section class="menu-screen" id="menu-options-screen" hidden>
+          <div class="menu-eyebrow">Game options</div>
+          <h2>Choose how to play</h2>
+          <p class="menu-copy">Resume your active campaign or begin a new mission with a different nation, start date and victory path.</p>
+          <div class="stack-sm">
+            <button class="btn btn-primary btn-lg" id="menu-continue-options" type="button">Continue campaign</button>
+            <button class="btn btn-blue btn-lg" id="menu-new" type="button">New campaign</button>
+            <button class="btn btn-ghost" id="menu-options-back" type="button">Back</button>
+          </div>
+        </section>
+
+        <section class="menu-screen" id="menu-new-screen" hidden>
+          <div class="menu-eyebrow">New campaign</div>
+          <h2>Select your nation</h2>
+          <div class="menu-form-grid">
+            <div class="menu-field span-2">
+              <span>Nation</span>
+              <div class="menu-country-picker">
+                <input id="new-game-country-search" type="search" placeholder="Search countries…" autocomplete="off" spellcheck="false" aria-label="Search countries" />
+                <div class="menu-country-list" id="new-game-country-list" role="listbox" aria-label="Countries"></div>
+              </div>
+            </div>
+            <div class="menu-field">
+              <span>Start date</span>
+              <input id="new-game-date" type="date" value="2026-01-01" />
+            </div>
+            <div class="menu-field">
+              <span class="menu-field-header"><span>Mission length</span><b id="mission-years-value">25 years</b></span>
+              <input id="mission-years" type="range" min="5" max="50" step="1" value="25" />
+            </div>
+            <div class="menu-field span-2">
+              <span>Victory path</span>
+              <div class="victory-path-cards">
+                <button type="button" class="victory-card active" data-victory="ascendancy">
+                  <strong>Ascendancy</strong>
+                  <span>Finish the mission ranked first by economic growth and rank gains.</span>
+                </button>
+                <button type="button" class="victory-card" data-victory="dominance">
+                  <strong>Dominance</strong>
+                  <span>Subjugate every rival great power before the mission ends.</span>
+                </button>
+              </div>
+              <input type="hidden" id="victory-path" value="ascendancy" />
+            </div>
+          </div>
+          <div class="menu-feedback" id="menu-start-feedback"></div>
+          <div class="menu-footer-actions">
+            <button class="btn btn-ghost" id="menu-new-back" type="button">Back</button>
+            <button class="btn btn-primary" id="menu-start" type="button">Start campaign</button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/topojson-client@3"></script>
+    <script type="module" src="./src/map.js?v=50"></script>
+  </body>
+</html>

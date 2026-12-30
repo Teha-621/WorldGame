@@ -1,0 +1,139 @@
+/* World Order theme: "situation room". Loaded after styles.css. */
+:root {
+  --bg-main: #172430;
+  --bg-panel: #1F3040;
+  --bg-elevated: #2A3F52;
+  --bg-secondary: #111C27;
+  --bg-ocean: #142A3D;
+  --bg-hover: #30485E;
+  --bg-active: #263B4E;
+  --accent-gold: #DDB166;
+  --accent-gold-bright: #EDC784;
+  --accent-gold-dim: rgba(221, 177, 102, 0.13);
+  --accent-gold-border: rgba(221, 177, 102, 0.55);
+  --accent-blue: #72ADD1;
+  --positive: #69BE97;
+  --danger: #E0736A;
+  --text-primary: #ECE9E0;
+  --text-secondary: #B7C2CC;
+  --text-muted: #8798A8;
+  --border: #31485C;
+  --border-subtle: rgba(64, 90, 112, 0.45);
+  --border-strong: #4A667E;
+  --font-display: 'Spectral', Georgia, serif;
+  --font-sans: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --topbar-h: 60px;
+  --rail-w: 214px;
+  --rail-collapsed-w: 64px;
+}
+body { font-variant-numeric: tabular-nums; }
+
+/* Sentence case instead of small capitals */
+.kpi-label, .clock-state, .rail-heading, .stat-tile-label, .gw-tab, .cp-tab,
+.section-head h3, .data-table th, .menu-eyebrow, .map-banner-title, #legend-label,
+.tag, .brand-label small, .map-toast-status, .menu-field > span {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+.stat-tile-label, .kpi-label, .rail-heading { font-size: 12px; }
+.section-head h3 { font-size: 14.5px; }
+.gw-tab, .cp-tab { font-size: 13px; }
+
+/* Top bar */
+.topbar { box-shadow: 0 1px 0 var(--accent-gold-border); }
+.nation-pill { max-width: 260px; overflow: hidden; }
+.nation-meta { overflow: hidden; }
+.nation-name, .nation-sub { max-width: 200px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kpi-cell { background: transparent; border: 0; border-left: 1px solid var(--border); border-radius: 0; }
+.kpi-val { font-size: 15px; }
+
+/* Command rail: nine sections instead of one long list */
+.rail-nav { padding: 6px 8px; gap: 2px; }
+.nav-item { position: relative; gap: 12px; padding: 9px 10px; border-radius: var(--radius-sm); text-align: left; }
+.nav-item .nav-label { display: flex; flex-direction: column; flex: 1; min-width: 0; font-size: 14px; line-height: 1.25; }
+.nav-label small { font-size: 11px; font-weight: 400; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nav-item.active { background: var(--accent-gold-dim); box-shadow: inset 3px 0 0 var(--accent-gold); }
+.nav-item.active .ui-icon { color: var(--accent-gold); }
+.mobile-nav-btn { position: relative; }
+.mobile-nav-btn small { display: none; }
+.mobile-nav-btn .nav-badge { position: absolute; top: 3px; right: 8px; }
+#app.rail-collapsed .nav-item { justify-content: center; padding: 11px 0; }
+#app.rail-collapsed .nav-item .nav-label { display: none; }
+
+/* Windows: sibling screens sit above the screen's own tabs */
+.gw-sections {
+  display: flex; flex-shrink: 0; gap: 4px; padding: 8px 16px; overflow-x: auto;
+  background: var(--bg-secondary); border-bottom: 1px solid var(--border);
+}
+.gw-section {
+  flex: none; padding: 6px 14px; border: 1px solid transparent; border-radius: 999px;
+  background: none; color: var(--text-secondary); font: 500 13px var(--font-sans); cursor: pointer;
+}
+.gw-section:hover { background: var(--bg-elevated); color: var(--text-primary); }
+.gw-section.active { background: var(--accent-gold); color: #17212B; }
+.game-window { border-radius: var(--radius-md); }
+.section-block, .stat-tile { border-radius: var(--radius-sm); }
+.stat-tile-value { font-size: 21px; }
+.btn, .seg-btn, .option-card { border-radius: var(--radius-sm); }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent-gold); outline-offset: 2px; }
+
+/* Messages appear under the top bar, away from panel content */
+.toast-stack { top: calc(var(--topbar-h) + 68px); bottom: auto; left: 50%; right: auto; transform: translateX(-50%); }
+
+/* Title menu */
+.game-menu-frame { border-radius: var(--radius-md); border-top: 3px solid var(--accent-gold); }
+.game-menu {
+  background:
+    repeating-linear-gradient(0deg, rgba(114,173,209,.07) 0 1px, transparent 1px 64px),
+    repeating-linear-gradient(90deg, rgba(114,173,209,.07) 0 1px, transparent 1px 64px),
+    #0F1D2B;
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* ===== Map ===== */
+#map.leaflet-container { background: radial-gradient(ellipse at 50% 45%, #1F3A52 0%, #142A3D 75%, #0F2030 100%) !important; }
+.country-shape { stroke-linejoin: round; }
+
+/* Country panel no longer covers search and zoom buttons */
+@media (min-width: 901px) {
+  .map-stage:has(.country-profile-panel:not(.is-hidden)) .map-top-controls {
+    right: calc(var(--profile-w) + 24px);
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+/* ===== grid-4: 4 -> 2 -> 1 by the width of the PANEL, no empty cells ===== */
+.gw-body, .cp-body { container-type: inline-size; }
+
+.gw-body .grid-4,
+.cp-body .grid-4 {
+  display: flex !important;   /* !important: society.js sets an inline style */
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+}
+.gw-body .grid-4 > *,
+.cp-body .grid-4 > * {
+  flex: 1 1 calc(25% - 9px);  /* 4 per row */
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@container (max-width: 720px) {
+  .gw-body .grid-4 > *,
+  .cp-body .grid-4 > * { flex-basis: calc(50% - 6px); }   /* 2 per row */
+}
+@container (max-width: 300px) {
+  .gw-body .grid-4 > *,
+  .cp-body .grid-4 > * { flex-basis: 100%; }              /* 1 per row */
+}
+
+/* No white box around a country after mouse click/drag (keyboard focus stays) */
+.country-shape:focus:not(:focus-visible) { outline: none; }
+
+/* Phones: inline two-column blocks stack too */
+@media (max-width: 900px) { .gw-body .grid-2 { grid-template-columns: minmax(0, 1fr) !important; } }

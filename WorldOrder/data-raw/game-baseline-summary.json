@@ -1,0 +1,1374 @@
+{
+ "AFG": {
+  "governingParty": "Taliban",
+  "system": "theocratic",
+  "competitive": false,
+  "headOfGovernment": "Mohammad Hasan Akhund",
+  "headOfState": "Hibatullah Akhundzada"
+ },
+ "AGO": {
+  "governingParty": "People's Movement for the Liberation of Angola",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "João Lourenço",
+  "headOfState": "João Lourenço"
+ },
+ "ALB": {
+  "governingParty": "Socialist Party of Albania",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Edi Rama",
+  "headOfState": "Bajram Begaj"
+ },
+ "AND": {
+  "governingParty": "Democrats for Andorra",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Xavier Espot Zamora",
+  "headOfState": "Josep-Lluís Serrano Pentinat"
+ },
+ "ARE": {
+  "governingParty": null,
+  "system": "absolute-monarchy",
+  "competitive": false,
+  "headOfGovernment": "Mohammed bin Rashid Al Maktoum",
+  "headOfState": "Mohammed Bin Zayed Al Nahyan"
+ },
+ "ARG": {
+  "governingParty": "Avanza Libertad",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Javier Milei",
+  "headOfState": "Javier Milei"
+ },
+ "ARM": {
+  "governingParty": "Armenian National Congress",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Nikol Pashinyan",
+  "headOfState": "Vahagn Khachatryan"
+ },
+ "ATG": {
+  "governingParty": "Antigua and Barbuda Labour Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Gaston Browne",
+  "headOfState": "Charles III"
+ },
+ "AUS": {
+  "governingParty": "Australian Labor Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Anthony Albanese",
+  "headOfState": "Charles III"
+ },
+ "AUT": {
+  "governingParty": "Austrian People's Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Christian Stocker",
+  "headOfState": "Alexander Van der Bellen"
+ },
+ "AZE": {
+  "governingParty": "New Azerbaijan Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Ali Asadov",
+  "headOfState": "Ilham Aliyev"
+ },
+ "BDI": {
+  "governingParty": "National Council for the Defense of Democracy–Forces for the Defense of Democracy",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Gervais Ndirakobuca",
+  "headOfState": "Évariste Ndayishimiye"
+ },
+ "BEL": {
+  "governingParty": "New Flemish Alliance",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Bart De Wever",
+  "headOfState": "Philippe of Belgium"
+ },
+ "BEN": {
+  "governingParty": null,
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Patrice Talon",
+  "headOfState": "Patrice Talon"
+ },
+ "BFA": {
+  "governingParty": null,
+  "system": "transitional",
+  "competitive": false,
+  "headOfGovernment": "Apollinaire Joachim Kyélem de Tambèla",
+  "headOfState": "Ibrahim Traoré"
+ },
+ "BGD": {
+  "governingParty": "Nagorik Shakti",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Muhammad Yunus",
+  "headOfState": "Mohammad Shahabuddin"
+ },
+ "BGR": {
+  "governingParty": "Citizens for European Development of Bulgaria",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Rosen Zhelyazkov",
+  "headOfState": "Rumen Radev"
+ },
+ "BHR": {
+  "governingParty": null,
+  "system": "absolute-monarchy",
+  "competitive": false,
+  "headOfGovernment": "Salman bin Hamad, Crown Prince of Bahrain",
+  "headOfState": "Hamad II of Bahrain"
+ },
+ "BHS": {
+  "governingParty": "Progressive Liberal Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Philip \"Brave\" Davis",
+  "headOfState": "Charles III"
+ },
+ "BIH": {
+  "governingParty": "Croatian Democratic Union of Bosnia and Herzegovina",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Borjana Krišto",
+  "headOfState": "Željko Komšić"
+ },
+ "BLR": {
+  "governingParty": "Communist Party of the Soviet Union",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Alexander Turchyn",
+  "headOfState": "Alexander Lukashenka"
+ },
+ "BLZ": {
+  "governingParty": "People's United Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Johnny Briceño",
+  "headOfState": "Charles III"
+ },
+ "BOL": {
+  "governingParty": "Christian Democratic Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Rodrigo Paz",
+  "headOfState": "Rodrigo Paz"
+ },
+ "BRA": {
+  "governingParty": "Workers' Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Luiz Inácio Lula da Silva",
+  "headOfState": "Luiz Inácio Lula da Silva"
+ },
+ "BRB": {
+  "governingParty": "Barbados Labour Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Mia Mottley",
+  "headOfState": "Sandra Mason"
+ },
+ "BRN": {
+  "governingParty": null,
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Hassanal Bolkiah I of Brunei",
+  "headOfState": "Hassanal Bolkiah I of Brunei"
+ },
+ "BTN": {
+  "governingParty": "People's Democratic Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Tshering Tobgay",
+  "headOfState": "Jigme Khesar Namgyel Wangchuck"
+ },
+ "BWA": {
+  "governingParty": "Umbrella for Democratic Change",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Duma Boko",
+  "headOfState": "Duma Boko"
+ },
+ "CAF": {
+  "governingParty": "National Convergence \"Kwa Na Kwa\"",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Félix Moloua",
+  "headOfState": "Faustin-Archange Touadéra"
+ },
+ "CAN": {
+  "governingParty": "Liberal Party of Canada",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Mark Carney",
+  "headOfState": "Charles III"
+ },
+ "CHE": {
+  "governingParty": null,
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Swiss Federal Council",
+  "headOfState": "Swiss Federal Council"
+ },
+ "CHL": {
+  "governingParty": "Broad Front",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Gabriel Boric",
+  "headOfState": "Gabriel Boric"
+ },
+ "CHN": {
+  "governingParty": "Chinese Communist Party",
+  "system": "one-party",
+  "competitive": false,
+  "headOfGovernment": "Li Qiang",
+  "headOfState": "Xi Jinping"
+ },
+ "CIV": {
+  "governingParty": "Democratic Party of Côte d'Ivoire – African Democratic Rally",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Robert Beugré Mambé",
+  "headOfState": "Alassane Ouattara"
+ },
+ "CMR": {
+  "governingParty": "Cameroon People's Democratic Movement",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Joseph Ngute",
+  "headOfState": "Paul Biya"
+ },
+ "COD": {
+  "governingParty": "Union for Democracy and Social Progress",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Judith Suminwa",
+  "headOfState": "Félix Tshisekedi"
+ },
+ "COG": {
+  "governingParty": "Congolese Party of Labour",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Anatole Collinet Makosso",
+  "headOfState": "Denis Sassou-Nguesso"
+ },
+ "COL": {
+  "governingParty": "Alianza Democrática",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Gustavo Petro",
+  "headOfState": "Gustavo Petro"
+ },
+ "COM": {
+  "governingParty": "Convention for the Renewal of the Comoros",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Azali Assoumani",
+  "headOfState": "Azali Assoumani"
+ },
+ "CPV": {
+  "governingParty": "Movement for Democracy",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Ulisses Correia e Silva",
+  "headOfState": "José Maria Neves"
+ },
+ "CRI": {
+  "governingParty": "Social Democratic Progress Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Rodrigo Chaves",
+  "headOfState": "Rodrigo Chaves"
+ },
+ "CUB": {
+  "governingParty": "Communist Party of Cuba",
+  "system": "one-party",
+  "competitive": false,
+  "headOfGovernment": "Manuel Marrero Cruz",
+  "headOfState": "Miguel Díaz-Canel"
+ },
+ "CYP": {
+  "governingParty": "Democratic Rally",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Nicos Christodoulides",
+  "headOfState": "Nicos Christodoulides"
+ },
+ "CZE": {
+  "governingParty": "ANO 2011",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Andrej Babiš",
+  "headOfState": "Petr Pavel"
+ },
+ "DEU": {
+  "governingParty": "CDU",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Friedrich Merz",
+  "headOfState": "Frank-Walter Steinmeier"
+ },
+ "DJI": {
+  "governingParty": "People's Rally for Progress",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Abdoulkader Kamil Mohamed",
+  "headOfState": "Ismail Omar Guelleh"
+ },
+ "DMA": {
+  "governingParty": "Dominica Labour Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Roosevelt Skerrit",
+  "headOfState": "Sylvanie Burton"
+ },
+ "DOM": {
+  "governingParty": "Dominican Revolutionary Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Luis Abinader",
+  "headOfState": "Luis Abinader"
+ },
+ "DZA": {
+  "governingParty": "National Liberation Front",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Sifi Ghrieb",
+  "headOfState": "Abdelmadjid Tebboune"
+ },
+ "ECU": {
+  "governingParty": "Ecuatoriano Unido",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Daniel Noboa",
+  "headOfState": "Daniel Noboa"
+ },
+ "EGY": {
+  "governingParty": null,
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Mostafa Madbouly",
+  "headOfState": "Abdel Fattah el-Sisi"
+ },
+ "ERI": {
+  "governingParty": "People's Front for Democracy and Justice",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Isaias Afwerki",
+  "headOfState": "Isaias Afwerki"
+ },
+ "ESP": {
+  "governingParty": "Spanish Socialist Workers' Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Pedro Sánchez",
+  "headOfState": "Felipe VI of Spain"
+ },
+ "EST": {
+  "governingParty": "Estonian Reform Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Kristen Michal",
+  "headOfState": "Alar Karis"
+ },
+ "ETH": {
+  "governingParty": "Prosperity Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Abiy Ahmed",
+  "headOfState": "Taye Atske Selassie"
+ },
+ "FIN": {
+  "governingParty": "National Coalition Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Petteri Orpo",
+  "headOfState": "Alexander Stubb"
+ },
+ "FJI": {
+  "governingParty": "People's Alliance",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Sitiveni Rabuka",
+  "headOfState": "Wiliame Katonivere"
+ },
+ "FRA": {
+  "governingParty": "Renaissance",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Sébastien Lecornu",
+  "headOfState": "Emmanuel Macron"
+ },
+ "FSM": {
+  "governingParty": null,
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Wesley Simina",
+  "headOfState": "Wesley Simina"
+ },
+ "GAB": {
+  "governingParty": "Gabonese Democratic Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Raymond Ndong Sima",
+  "headOfState": "Brice Clotaire Oligui Nguema"
+ },
+ "GBR": {
+  "governingParty": "Labour Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Keir Starmer",
+  "headOfState": "Charles III"
+ },
+ "GEO": {
+  "governingParty": "Georgian Dream",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Irakli Kobakhidze",
+  "headOfState": "Mikheil Kavelashvili"
+ },
+ "GHA": {
+  "governingParty": "New Patriotic Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Nana Akufo-Addo",
+  "headOfState": "John Mahama"
+ },
+ "GIN": {
+  "governingParty": "Union of Democratic Forces of Guinea",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Bah Oury",
+  "headOfState": "Mamadi Doumbouya"
+ },
+ "GMB": {
+  "governingParty": "National People's Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Adama Barrow",
+  "headOfState": "Adama Barrow"
+ },
+ "GNB": {
+  "governingParty": "Madem G15",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Rui Duarte de Barros",
+  "headOfState": "Umaro Sissoco Embaló"
+ },
+ "GNQ": {
+  "governingParty": "Democratic Party of Equatorial Guinea",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Manuel Osa Nsue Nsua",
+  "headOfState": "Teodoro Obiang"
+ },
+ "GRC": {
+  "governingParty": "New Democracy",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Kyriakos Mitsotakis",
+  "headOfState": "Konstantinos Tasoulas"
+ },
+ "GRD": {
+  "governingParty": "National Democratic Congress",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Dickon Mitchell",
+  "headOfState": "Charles III"
+ },
+ "GTM": {
+  "governingParty": "Semilla Movement",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Bernardo Arévalo de León",
+  "headOfState": "Bernardo Arévalo de León"
+ },
+ "GUY": {
+  "governingParty": "People's Progressive Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Hugo Chávez",
+  "headOfState": "Irfaan Ali"
+ },
+ "HND": {
+  "governingParty": "Liberal Party of Honduras",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Xiomara Castro",
+  "headOfState": "Xiomara Castro"
+ },
+ "HRV": {
+  "governingParty": "Croatian Democratic Union",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Andrej Plenković",
+  "headOfState": "Zoran Milanović"
+ },
+ "HTI": {
+  "governingParty": null,
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Alix Didier Fils-Aimé",
+  "headOfState": "Transitional Presidential Council"
+ },
+ "HUN": {
+  "governingParty": "Fidesz",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Viktor Orbán",
+  "headOfState": "Tamás Sulyok"
+ },
+ "IDN": {
+  "governingParty": "Golkar",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Prabowo Subianto",
+  "headOfState": "Prabowo Subianto"
+ },
+ "IND": {
+  "governingParty": "Bharatiya Janata Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Narendra Modi",
+  "headOfState": "Droupadi Murmu"
+ },
+ "IRL": {
+  "governingParty": "Fianna Fáil",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Micheál Martin",
+  "headOfState": "Catherine Connolly"
+ },
+ "IRN": {
+  "governingParty": "Combatant Clergy Association",
+  "system": "theocratic",
+  "competitive": false,
+  "headOfGovernment": "Masoud Pezeshkian",
+  "headOfState": "Ali Khamenei"
+ },
+ "IRQ": {
+  "governingParty": "Islamic Dawa Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Muhammad Shia' al-Sudani",
+  "headOfState": "Nizar Amidi"
+ },
+ "ISL": {
+  "governingParty": "Social Democratic Alliance",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Kristrún Mjöll Frostadóttir",
+  "headOfState": "Halla Tómasdóttir"
+ },
+ "ISR": {
+  "governingParty": "Likud",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Benjamin Netanyahu",
+  "headOfState": "Isaac Herzog"
+ },
+ "ITA": {
+  "governingParty": "Brothers of Italy",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Giorgia Meloni",
+  "headOfState": "Sergio Mattarella"
+ },
+ "JAM": {
+  "governingParty": "Jamaica Labour Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Andrew Holness",
+  "headOfState": "Charles III"
+ },
+ "JOR": {
+  "governingParty": null,
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Jafar Hassan",
+  "headOfState": "Abdullah II of Jordan"
+ },
+ "JPN": {
+  "governingParty": "Liberal Democratic Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Sanae Takaichi",
+  "headOfState": "Naruhito"
+ },
+ "KAZ": {
+  "governingParty": "Amanat",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Olzhas Bektenov",
+  "headOfState": "Kassym-Jomart Tokayev"
+ },
+ "KEN": {
+  "governingParty": "United Democratic Alliance",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "William Ruto",
+  "headOfState": "William Ruto"
+ },
+ "KGZ": {
+  "governingParty": "Mekenchil",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Adylbek Kasymaliev",
+  "headOfState": "Sadyr Japarov"
+ },
+ "KHM": {
+  "governingParty": "Cambodian People's Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Hun Manet",
+  "headOfState": "Norodom Sihamoni"
+ },
+ "KIR": {
+  "governingParty": "Tobwaan Kiribati Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Taneti Maamau",
+  "headOfState": "Taneti Maamau"
+ },
+ "KNA": {
+  "governingParty": "Saint Kitts and Nevis Labour Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Terrance Drew",
+  "headOfState": "Charles III"
+ },
+ "KOR": {
+  "governingParty": "Democratic Party of Korea",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Lee Jae Myung",
+  "headOfState": "Lee Jae Myung"
+ },
+ "KWT": {
+  "governingParty": null,
+  "system": "absolute-monarchy",
+  "competitive": false,
+  "headOfGovernment": "Ahmad Al-Abdullah Al-Sabah",
+  "headOfState": "Mishal Al-Ahmad Al-Jaber Al-Sabah"
+ },
+ "LAO": {
+  "governingParty": "Lao People's Revolutionary Party",
+  "system": "one-party",
+  "competitive": false,
+  "headOfGovernment": "Sonexay Siphandone",
+  "headOfState": "Thongloun Sisoulith"
+ },
+ "LBN": {
+  "governingParty": null,
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Nawaf Salam",
+  "headOfState": "Joseph Aoun"
+ },
+ "LBR": {
+  "governingParty": "Unity Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Joseph Boakai",
+  "headOfState": "Joseph Boakai"
+ },
+ "LBY": {
+  "governingParty": null,
+  "system": "transitional",
+  "competitive": false,
+  "headOfGovernment": "Abd al-Hamid Al-Dabiba",
+  "headOfState": "Mohamed al-Menfi"
+ },
+ "LCA": {
+  "governingParty": "Saint Lucia Labour Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Philip J. Pierre",
+  "headOfState": "Charles III"
+ },
+ "LIE": {
+  "governingParty": "Fatherland Union",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Brigitte Haas",
+  "headOfState": "Hans-Adam II, Prince of Liechtenstein"
+ },
+ "LKA": {
+  "governingParty": "National People's Power",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Harini Amarasuriya",
+  "headOfState": "Anura Kurankan Dissanayake"
+ },
+ "LSO": {
+  "governingParty": "Revolution for Prosperity",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Sam Matekane",
+  "headOfState": "Letsie III of Lesotho"
+ },
+ "LTU": {
+  "governingParty": "Social Democratic Party of Lithuania",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Inga Ruginienė",
+  "headOfState": "Gitanas Nausėda"
+ },
+ "LUX": {
+  "governingParty": "Christian Social People's Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Luc Frieden",
+  "headOfState": "Guillaume V, Grand Duke of Luxembourg"
+ },
+ "LVA": {
+  "governingParty": "New Unity",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Evika Siliņa",
+  "headOfState": "Edgars Rinkēvičs"
+ },
+ "MAR": {
+  "governingParty": "National Rally of Independents",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Aziz Akhannouch",
+  "headOfState": "Mohammed VI"
+ },
+ "MCO": {
+  "governingParty": null,
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Christophe Mirmand",
+  "headOfState": "Albert II, Prince of Monaco"
+ },
+ "MDA": {
+  "governingParty": "Liberal Democratic Party of Moldova",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Alexandru Munteanu",
+  "headOfState": "Maia Sandu"
+ },
+ "MDG": {
+  "governingParty": null,
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Herintsalama Rajaonarivelo",
+  "headOfState": "Michael Randrianirina"
+ },
+ "MDV": {
+  "governingParty": "Adhaalath Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Mohamed Muizzu",
+  "headOfState": "Mohamed Muizzu"
+ },
+ "MEX": {
+  "governingParty": "Morena",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Claudia Sheinbaum",
+  "headOfState": "Claudia Sheinbaum"
+ },
+ "MHL": {
+  "governingParty": null,
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Hilda Heine",
+  "headOfState": "Hilda Heine"
+ },
+ "MKD": {
+  "governingParty": "Internal Macedonian Revolutionary Organization – Democratic Party for Macedonian National Unity",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Hristijan Mickoski",
+  "headOfState": "Gordana Siljanovska-Davkova"
+ },
+ "MLI": {
+  "governingParty": null,
+  "system": "transitional",
+  "competitive": false,
+  "headOfGovernment": "Abdoulaye Maïga",
+  "headOfState": "Assimi Goïta"
+ },
+ "MLT": {
+  "governingParty": "Labour Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Robert Abela",
+  "headOfState": "Myriam Spiteri Debono"
+ },
+ "MMR": {
+  "governingParty": "Union Solidarity and Development Party",
+  "system": "transitional",
+  "competitive": false,
+  "headOfGovernment": "Min Aung Hlaing",
+  "headOfState": "Myint Swe"
+ },
+ "MNE": {
+  "governingParty": "Europe Now",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Milojko Spajić",
+  "headOfState": "Jakov Milatović"
+ },
+ "MNG": {
+  "governingParty": "Mongolian People's Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Gombojavyn Zandanshatar",
+  "headOfState": "Khurelsukh Ukhnaa"
+ },
+ "MOZ": {
+  "governingParty": "FRELIMO",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Maria Benvinda Levy",
+  "headOfState": "Daniel Chapo"
+ },
+ "MRT": {
+  "governingParty": "Equity Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Moctar Ould Djay",
+  "headOfState": "Mohamed Ould Ghazouani"
+ },
+ "MUS": {
+  "governingParty": "Militant Socialist Movement",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Pravind Jugnauth",
+  "headOfState": "Dharam Gokhool"
+ },
+ "MWI": {
+  "governingParty": "Malawi Congress Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Lazarus Chakwera",
+  "headOfState": "Lazarus Chakwera"
+ },
+ "MYS": {
+  "governingParty": "People's Justice Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Anwar Ibrahim",
+  "headOfState": "Ibrahim Iskandar of Johor"
+ },
+ "NAM": {
+  "governingParty": "SWAPO Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Elijah Ngurare",
+  "headOfState": "Netumbo Nandi-Ndaitwah"
+ },
+ "NER": {
+  "governingParty": "National Movement for the Development of Society",
+  "system": "transitional",
+  "competitive": false,
+  "headOfGovernment": "Ali Lamine Zeine",
+  "headOfState": "Abdourahamane Tiani"
+ },
+ "NGA": {
+  "governingParty": "Action Congress of Nigeria",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Bola Tinubu",
+  "headOfState": "Bola Tinubu"
+ },
+ "NIC": {
+  "governingParty": "Sandinista National Liberation Front",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Daniel Ortega",
+  "headOfState": "Daniel Ortega"
+ },
+ "NLD": {
+  "governingParty": null,
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Dick Schoof",
+  "headOfState": "William Alexander of the Netherlands"
+ },
+ "NOR": {
+  "governingParty": "Norwegian Labour Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Jonas Gahr Støre",
+  "headOfState": "Harald V of Norway"
+ },
+ "NPL": {
+  "governingParty": "Communist Party of Nepal (Fourth Convention)",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Pushpa Kamal Dahal",
+  "headOfState": "Ram Chandra Poudel"
+ },
+ "NRU": {
+  "governingParty": "Nauru First",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "David Adeang",
+  "headOfState": "David Adeang"
+ },
+ "NZL": {
+  "governingParty": "New Zealand National Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Christopher Luxon",
+  "headOfState": "Charles III"
+ },
+ "OMN": {
+  "governingParty": null,
+  "system": "absolute-monarchy",
+  "competitive": false,
+  "headOfGovernment": "Haitham bin Tarik Al Said",
+  "headOfState": "Haitham bin Tarik Al Said"
+ },
+ "PAK": {
+  "governingParty": "Pakistan Muslim League (N)",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Shehbaz Sharif",
+  "headOfState": "Asif Ali Zardari"
+ },
+ "PAN": {
+  "governingParty": "Democratic Change",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "José Raúl Mulino",
+  "headOfState": "José Raúl Mulino"
+ },
+ "PER": {
+  "governingParty": "Alliance for Progress",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "José Jerí",
+  "headOfState": "José Jerí"
+ },
+ "PHL": {
+  "governingParty": "Kilusang Bagong Lipunan",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Bongbong Marcos",
+  "headOfState": "Bongbong Marcos"
+ },
+ "PLW": {
+  "governingParty": null,
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Surangel Whipps Jr.",
+  "headOfState": "Surangel Whipps Jr."
+ },
+ "PNG": {
+  "governingParty": "Pangu Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "James Marape",
+  "headOfState": "Charles III"
+ },
+ "POL": {
+  "governingParty": "Civic Coalition",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Donald Tusk",
+  "headOfState": "Karol Nawrocki"
+ },
+ "PRK": {
+  "governingParty": "Workers’ Party of Korea",
+  "system": "one-party",
+  "competitive": false,
+  "headOfGovernment": "Pak Thae-song",
+  "headOfState": "Kim Jong-un"
+ },
+ "PRT": {
+  "governingParty": "Social Democratic Party",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Luís Montenegro",
+  "headOfState": "Marcelo Rebelo de Sousa"
+ },
+ "PRY": {
+  "governingParty": "Authentic Radical Liberal Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Santiago Peña",
+  "headOfState": "Santiago Peña"
+ },
+ "PSE": {
+  "governingParty": "Fatah",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Mohammad Mustafa",
+  "headOfState": "Mahmoud Abbas"
+ },
+ "QAT": {
+  "governingParty": null,
+  "system": "absolute-monarchy",
+  "competitive": false,
+  "headOfGovernment": "Mohammed bin Abdulrahman Al Thani",
+  "headOfState": "Tamim bin Hamad Al Thani"
+ },
+ "ROU": {
+  "governingParty": "National Liberal Party",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Ilie Bolojan",
+  "headOfState": "Nicușor Dan"
+ },
+ "RUS": {
+  "governingParty": null,
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Mikhail Mishustin",
+  "headOfState": "Vladimir Putin"
+ },
+ "RWA": {
+  "governingParty": "Rwandan Patriotic Front",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Justin Nsengiyumva",
+  "headOfState": "Paul Kagame"
+ },
+ "SAU": {
+  "governingParty": null,
+  "system": "absolute-monarchy",
+  "competitive": false,
+  "headOfGovernment": "Salman bin Abdulaziz Al Saud",
+  "headOfState": "Salman bin Abdulaziz Al Saud"
+ },
+ "SDN": {
+  "governingParty": null,
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Abdalla Hamdok",
+  "headOfState": "Abdel Fattah al-Burhan"
+ },
+ "SEN": {
+  "governingParty": "African Patriots of Senegal for Work, Ethics and Fraternity",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Bassirou Diomaye Faye",
+  "headOfState": "Bassirou Diomaye Faye"
+ },
+ "SGP": {
+  "governingParty": "People's Action Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Lawrence Wong",
+  "headOfState": "Tharman Shanmugaratnam"
+ },
+ "SLB": {
+  "governingParty": null,
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Jeremiah Manele",
+  "headOfState": "Charles III"
+ },
+ "SLE": {
+  "governingParty": "Sierra Leone People's Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "David Sengeh",
+  "headOfState": "Julius Maada Bio"
+ },
+ "SLV": {
+  "governingParty": "Democratic Change",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Nayib Bukele",
+  "headOfState": "Nayib Bukele"
+ },
+ "SMR": {
+  "governingParty": "Party of Socialists and Democrats",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": null,
+  "headOfState": "Denise Bronzetti"
+ },
+ "SOM": {
+  "governingParty": "Union for Peace and Development Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Hamza Abdi Barre",
+  "headOfState": "Hassan Sheikh Mohamud"
+ },
+ "SRB": {
+  "governingParty": "Serbian Progressive Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Đuro Macut",
+  "headOfState": "Aleksandar Vučić"
+ },
+ "SSD": {
+  "governingParty": "Sudan People's Liberation Movement",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Salva Kiir Mayardit",
+  "headOfState": "Salva Kiir Mayardit"
+ },
+ "STP": {
+  "governingParty": "Independent Democratic Action",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Américo Ramos",
+  "headOfState": "Carlos Vila Nova"
+ },
+ "SUR": {
+  "governingParty": "National Democratic Party",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Jennifer Geerlings-Simons",
+  "headOfState": "Jennifer Geerlings-Simons"
+ },
+ "SVK": {
+  "governingParty": "Direction – Social Democracy",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Robert Fico",
+  "headOfState": "Peter Pellegrini"
+ },
+ "SVN": {
+  "governingParty": "Freedom Movement",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Robert Golob",
+  "headOfState": "Nataša Pirc Musar"
+ },
+ "SWE": {
+  "governingParty": "Moderate Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Ulf Kristersson",
+  "headOfState": "Carl XVI Gustaf of Sweden"
+ },
+ "SWZ": {
+  "governingParty": null,
+  "system": "absolute-monarchy",
+  "competitive": false,
+  "headOfGovernment": "Edeupa Yerimin",
+  "headOfState": "Mswati III"
+ },
+ "SYC": {
+  "governingParty": "United Seychelles Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Patrick Herminie",
+  "headOfState": "Patrick Herminie"
+ },
+ "SYR": {
+  "governingParty": null,
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Mohammed al-Bashir",
+  "headOfState": "Ahmed al-Sharaa"
+ },
+ "TCD": {
+  "governingParty": "Patriotic Salvation Movement",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Allamaye Halina",
+  "headOfState": "Mahamat Déby"
+ },
+ "TGO": {
+  "governingParty": "Rally of the Togolese People",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Faure Essozimna Gnassingbé",
+  "headOfState": "Jean-Lucien Savi de Tové"
+ },
+ "THA": {
+  "governingParty": "Communist Party of Thailand",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Phumtham Wechayachai",
+  "headOfState": "Rama X of Thailand"
+ },
+ "TJK": {
+  "governingParty": "People's Democratic Party of Tajikistan",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Kokhir Rasulzoda",
+  "headOfState": "Emomali Rahmon"
+ },
+ "TKM": {
+  "governingParty": "Democratic Party of Turkmenistan",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Serdar Berdimuhamedow",
+  "headOfState": "Serdar Berdimuhamedow"
+ },
+ "TLS": {
+  "governingParty": "National Congress for Timorese Reconstruction",
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Xanana Gusmão",
+  "headOfState": "José Ramos-Horta"
+ },
+ "TON": {
+  "governingParty": null,
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Fatafehi Fakafānua, 8th Lord Fakafānua",
+  "headOfState": "Tupou VI of Tonga"
+ },
+ "TTO": {
+  "governingParty": "United National Congress",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Kamla Persad-Bissessar",
+  "headOfState": "Christine Kangaloo"
+ },
+ "TUN": {
+  "governingParty": null,
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Sarra Zaafrani",
+  "headOfState": "Kais Saied"
+ },
+ "TUR": {
+  "governingParty": "Justice and Development Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Recep Tayyip Erdoğan",
+  "headOfState": "Recep Tayyip Erdoğan"
+ },
+ "TUV": {
+  "governingParty": null,
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Ben Do",
+  "headOfState": "Charles III"
+ },
+ "TWN": {
+  "governingParty": "Democratic Progressive Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Cho Jung-tai",
+  "headOfState": "Lai Ching-te"
+ },
+ "TZA": {
+  "governingParty": "Party of the Revolution",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Samia Suluhu Hassan",
+  "headOfState": "Samia Suluhu Hassan"
+ },
+ "UGA": {
+  "governingParty": "National Resistance Movement",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Nabbanja Robinah",
+  "headOfState": "Yoweri Museveni"
+ },
+ "UKR": {
+  "governingParty": null,
+  "system": "semi-presidential",
+  "competitive": true,
+  "headOfGovernment": "Yulia Svyrydenko",
+  "headOfState": "Volodymyr Zelenskyy"
+ },
+ "URY": {
+  "governingParty": "Broad Front",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Yamandú Orsi",
+  "headOfState": "Yamandú Orsi"
+ },
+ "USA": {
+  "governingParty": "Republican Party",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Donald Trump",
+  "headOfState": "Donald Trump"
+ },
+ "UZB": {
+  "governingParty": "Communist Party of the Soviet Union",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Shavkat Mirziyoyev",
+  "headOfState": "Shavkat Mirziyoyev"
+ },
+ "VAT": {
+  "governingParty": null,
+  "system": "theocratic",
+  "competitive": false,
+  "headOfGovernment": "Raffaella Petrini",
+  "headOfState": "Leo XIV"
+ },
+ "VCT": {
+  "governingParty": "New Democratic Party",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Godwin Friday",
+  "headOfState": "Charles III"
+ },
+ "VEN": {
+  "governingParty": "United Socialist Party of Venezuela",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Nicolás Maduro",
+  "headOfState": "Nicolás Maduro"
+ },
+ "VNM": {
+  "governingParty": "Communist Party of Vietnam",
+  "system": "one-party",
+  "competitive": false,
+  "headOfGovernment": "Phạm Minh Chính",
+  "headOfState": "Tô Lâm"
+ },
+ "VUT": {
+  "governingParty": "Vanua'aku Pati",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Bob Loughman",
+  "headOfState": "Nikenike Vurobaravu"
+ },
+ "WSM": {
+  "governingParty": "Faʻatuatua i le Atua Samoa ua Tasi",
+  "system": "constitutional-monarchy",
+  "competitive": true,
+  "headOfGovernment": "Fiamē Naomi Mataʻafa",
+  "headOfState": "Va'aletoa Sualauvi II"
+ },
+ "XKS": {
+  "governingParty": "Vetëvendosje!",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Albin Kurti",
+  "headOfState": "Vjosa Osmani"
+ },
+ "YEM": {
+  "governingParty": "General People's Congress",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Salem Saleh bin Braik",
+  "headOfState": "Rashad al-Alimi"
+ },
+ "ZAF": {
+  "governingParty": "African National Congress",
+  "system": "parliamentary",
+  "competitive": true,
+  "headOfGovernment": "Cyril Ramaphosa",
+  "headOfState": "Cyril Ramaphosa"
+ },
+ "ZMB": {
+  "governingParty": "Patriotic Front",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Edgar Lungu",
+  "headOfState": "Hakainde Hichilema"
+ },
+ "ZWE": {
+  "governingParty": "Zimbabwe African National Union – Patriotic Front",
+  "system": "presidential",
+  "competitive": true,
+  "headOfGovernment": "Emmerson Mnangagwa",
+  "headOfState": "Emmerson Mnangagwa"
+ }
+}
